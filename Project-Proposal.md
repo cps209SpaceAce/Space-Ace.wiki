@@ -23,10 +23,11 @@ Sketch
 * About Screen
 * High Score Screen
 * Cheat Mode
+* Sound Effects
 * Game Logic
 * Levels
 * Difficulty
-* Basic game play
+* Basic Game Play
 ## B-Level
 * Game save/load
 ## A-Level
