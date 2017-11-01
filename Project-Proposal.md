@@ -1,8 +1,8 @@
 
 Overview
 ---
----
 Game Details
+---
 
 Game Play:
 3 Lives
