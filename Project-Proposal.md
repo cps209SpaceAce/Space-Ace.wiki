@@ -21,6 +21,7 @@ Sketch
 * Title Screen
 * Help Screen
 * About Screen
+* High Score Screen
 * Cheat Mode
 * Game Logic
 * Levels
