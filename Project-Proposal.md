@@ -1,5 +1,5 @@
-Project Proposal
-***Overview
+
+Overview
 ---
 Game Details
 
