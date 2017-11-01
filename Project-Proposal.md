@@ -8,7 +8,6 @@ Game Play:
 * 3 Lives
 * Power Ups
 * Bad Guys
-* Boss
 Point System:
 
 Levels:
@@ -41,6 +40,8 @@ Sketch
 * Difficulty
 * Basic Game Play
 ## B-Level
+* Real Time Action
 * Game save/load
 ## A-Level
+* Boss
 ## Bonus
