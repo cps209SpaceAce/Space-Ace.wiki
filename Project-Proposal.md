@@ -8,11 +8,15 @@ Game Play:
 * 3 Lives
 * Power Ups
 * Bad Guys
+* Mines
+* Asteroid
 Point System:
 
 Levels:
-
 * 3 Levels
+* With Boss at end
+* Level last a certain amount of time
+
 Difficulty:
 
 * 3 Difficulty
@@ -37,11 +41,12 @@ Sketch
 * Game Logic
 * Levels
 * Difficulty
-* Basic Game Play
+* Basic Game Play (Dumb AI)
 ## B-Level
 * Real Time Action
-* Game save/load
 * Sound Effects
+* Advanced Game Play (Better AI)
 ## A-Level
-* Boss
+* Game save/load
 ## Bonus
+* Boss
