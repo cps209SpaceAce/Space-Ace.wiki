@@ -5,16 +5,19 @@ Game Details
 ---
 
 Game Play:
-3 Lives
-Power Ups
-Bad Guys
-Boss
+3 Lives\n
+Power Ups\n
+Bad Guys\n
+Boss\n
 Point System:
 
 Levels:
+\n
 3 Levels
 Difficulty:
+\n
 3 Difficulty
+\n
 More Bad Guys
 
 Technical Aspects:
