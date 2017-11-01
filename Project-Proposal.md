@@ -1,6 +1,5 @@
-# Project Proposal
-***
-## Overview
+Project Proposal
+***Overview
 ---
 Game Details
 
@@ -14,9 +13,8 @@ Difficulty:
 
 Technical Aspects:
 
-## Sketch
----
-# Features
+Sketch
+---Features
 
 ## C-Level
 * Title Screen
