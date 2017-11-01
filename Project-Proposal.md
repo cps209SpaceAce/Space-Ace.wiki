@@ -19,16 +19,15 @@ Technical Aspects:
 # Features
 
 ## C-Level
-* High Score Screen
-* Help Screen
 * Title Screen
+* Help Screen
 * About Screen
 * Cheat Mode
 * Game Logic
 * Levels
 * Difficulty
-* Basic obstacles
-* Basic game play (no animation)
+* Basic game play
 ## B-Level
+* Game save/load
 ## A-Level
 ## Bonus
