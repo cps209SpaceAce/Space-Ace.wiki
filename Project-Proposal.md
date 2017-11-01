@@ -1,6 +1,7 @@
 
 Overview
 ---
+---
 Game Details
 
 Game Play:
