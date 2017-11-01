@@ -1,7 +1,7 @@
 # Project Proposal
-___
+---
 ## Overview
-___
+---
 Game Details
 
 Game Play:
