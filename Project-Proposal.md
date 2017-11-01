@@ -34,7 +34,6 @@ Sketch
 * About Screen
 * High Score Screen
 * Cheat Mode
-* Sound Effects
 * Game Logic
 * Levels
 * Difficulty
@@ -42,6 +41,7 @@ Sketch
 ## B-Level
 * Real Time Action
 * Game save/load
+* Sound Effects
 ## A-Level
 * Boss
 ## Bonus
