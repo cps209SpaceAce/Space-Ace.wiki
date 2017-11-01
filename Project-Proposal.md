@@ -15,7 +15,7 @@ Technical Aspects:
 
 Sketch
 ---
-Features
+# Features
 
 ## C-Level
 * Title Screen
