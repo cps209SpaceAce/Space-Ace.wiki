@@ -5,23 +5,24 @@ Game Details
 ---
 
 Game Play:
-3 Lives
-Power Ups
-Bad Guys
-Boss
+* 3 Lives
+* Power Ups
+* Bad Guys
+* Boss
 Point System:
 
 Levels:
 
-3 Levels
+* 3 Levels
 Difficulty:
 
-3 Difficulty
-
-More Bad Guys
+* 3 Difficulty
+* Faster Bullets
+* Faster Rate of Fire
+* More Bad Guys
 
 Technical Aspects:
-Real Time
+* Real Time
 Save - Load
 
 Sketch
