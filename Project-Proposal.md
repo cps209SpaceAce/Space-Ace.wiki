@@ -60,5 +60,5 @@ Sketch
 * Levels
 * Game save/load
 ## Bonus
-* extra ships
+* Ships Skin Selection
 * Bosses
