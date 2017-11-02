@@ -6,7 +6,7 @@ Earth and its system are under attack! The attacker? An alien race known as the 
 Game Details
 ---
 
-Game Play:
+# Game Play:
 You start by selecting a user, ship, and difficulty. Then you can either continue a previous game or start a new one by clicking continue or start respectively. All game play is in real time. Each level is around 1-2 minutes long. You move to the right and there is no way to speed up the level. You can move up, down, left, and right to the borders of the screen. Enemies and obstacles move at you from the right. Your ship can fire straight forward, and you can release bombs that damage everything on the screen. You start out with 3 lives. If you fly into an obstacle or enemy or get hit by enemy fire you lose a life. You win by surviving to the end of the level.
 * 3 Lives
 * Power Ups
@@ -14,23 +14,23 @@ You start by selecting a user, ship, and difficulty. Then you can either continu
 * Mines
 * Asteroid
 
-Point System:
+# Point System:
 You earn points by destroying enemies and obstacles; bonus points are awarded for the number of lives and bombs you have left at thee end of each level. High scores for levels and campaigns are displayed on a high score board accessed from the menu.
 
-Levels:
+# Levels:
 There are three levels each with more enemies than the last. New types of enemies will be intruded each level with the last level including a boss. Each level last around 1-2 minutes.
 * 3 Levels
 * With Boss at end
 * Level last a certain amount of time
 
-Difficulty:
+# Difficulty:
 There are three difficulties easy, medium, and hard. From easy to hard the enemies fire more often, projectiles move faster, and more enemies appear.
 * 3 Difficulty
 * Faster Bullets
 * Faster Rate of Fire
 * More Bad Guys
 
-Technical Aspects:
+# Technical Aspects:
 This game runs on windows 10 and has a WPF GUI. It will have a menu, high score board, and about page. From the menu, you can set difficulty and pick a ship. The program saves your progress and allows you pick up where you left off. 
 * Real Time
 Save - Load
