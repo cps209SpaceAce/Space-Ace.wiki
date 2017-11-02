@@ -1,7 +1,7 @@
 
 Overview
 ---
-Earth and its system are under attack! The attacker? An alien race known as the Volkeir. They are hellbent on galactic domination with only the Celestial Protection Syndicate to stop them. But the C.P.S cannot hold their ground much longer. The Volkeir continue to push further and further into allied space. The 209th “Space Aces” have found a weak point in the Volkeir’s line of attack and sacrificed everything they had to get a ship past enemy lines. You play as that last surviving pilot for the 209th squadron. You are tasked with moving deep into enemy territory to destroy General F (Real name is still unknown). Your ship (“The Dove of War”) is armed with a fully repeating t67-hailfire plasma cannon and three Techron-helious anti-matter bombs. Your ship is also adaptable allowing you upgrade as you go. You will have to fly through asteroid belts, mines, space monsters and swarms of hostile fighters until you reach general F himself and cut the head of this empire of a snake.  
+Earth and its system are under attack! The attacker? An alien race known as the Volkeir. They are hellbent on galactic domination with only the Celestial Protection Syndicate to stop them. But the C.P.S cannot hold their ground much longer. The Volkeir continue to push further and further into allied space. The 209th “Space Aces” have found a weak point in the Volkeir’s line of attack and sacrificed everything they had to get a ship past enemy lines. You play as that last surviving pilot for the 209th squadron. You are tasked with moving deep into enemy territory to destroy General P (Real name is still unknown). Your ship (“The Dove of War”) is armed with a fully repeating T67-HailFire plasma cannon and three Techron-helious anti-matter bombs. Your ship is also adaptable allowing you upgrade as you go. You will have to fly through asteroid belts, mines, space monsters and swarms of hostile fighters until you reach General P himself and cut the head of this empire of a snake.  
    
 Game Details
 ---
@@ -32,7 +32,11 @@ There are three difficulties easy, medium, and hard. From easy to hard the enemi
 
 # Technical Aspects:
 This game runs on windows 10 and has a WPF GUI. It will have a menu, high score board, and about page. From the menu, you can set difficulty and pick a ship. The program saves your progress and allows you pick up where you left off. 
+
+
 * Real Time
+
+
 Save - Load
 
 Sketch
