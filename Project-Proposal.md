@@ -49,13 +49,13 @@ Sketch
 * Cheat Mode
 * Game Logic
 * Difficulty
-* Basic AI
-## B-Level
-* Bomb
-* Real Time Action
 * Sound Effects
+* Basic AI
+* Basic Combat
+## B-Level
+* Advanced Combat
+* Real Time Action
 * Advanced AI
-* Power Ups
 ## A-Level
 * Levels
 * Game save/load
