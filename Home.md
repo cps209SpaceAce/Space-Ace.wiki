@@ -8,7 +8,7 @@ Features
 
 Screenshots
 
-Project Proposal
+[Project Proposal] (https://github.com/cps209SpaceAce/Space-Ace/wiki/Project-Proposal)
 
 Design
 ---
