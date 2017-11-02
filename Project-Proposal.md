@@ -43,12 +43,14 @@ Sketch
 * Game Logic
 * Levels
 * Difficulty
-* Basic Game Play (Dumb AI)
+* Basic AI
+* Bombs
 ## B-Level
 * Real Time Action
 * Sound Effects
-* Advanced Game Play (Better AI)
+* Advanced AI
+* Power Ups
 ## A-Level
 * Game save/load
 ## Bonus
-* Boss
+* Bosses
