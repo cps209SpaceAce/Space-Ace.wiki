@@ -6,17 +6,18 @@
 
 Game
 ---
-<!-- * Features -->
 
 * [Project Proposal](https://github.com/cps209SpaceAce/Space-Ace/wiki/Project-Proposal)
+
+* Instructions
 
 * Screenshots
 
 Design
 ---
-* Design
+<!-- * Design -->
 
-* Game Specification
+<!-- * Game Specification -->
 
 * Road Map
 
