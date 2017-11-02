@@ -5,31 +5,29 @@ Project overview
 
 Game
 ---
-Features
+* Features
 
-Screenshots
+* Screenshots
 
-[Project Proposal](https://github.com/cps209SpaceAce/Space-Ace/wiki/Project-Proposal)
+* [Project Proposal](https://github.com/cps209SpaceAce/Space-Ace/wiki/Project-Proposal)
 
 
 Design
 ---
-Design
+* Design
 
-Game Specification
+* Game Specification
 
-Road Map
+* Road Map
 
 Development
 
-Test Plan
+* Test Plan
 
 Log
 ---
-[Madanat's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/JMadanatJournal)
+* [Madanat's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/JMadanatJournal)
 
+* [Mansfield's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/MansfieldJournal)
 
-[Mansfield's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/MansfieldJournal)
-
-
-[Meyer's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/MeyerJournal)
+* [Meyer's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/MeyerJournal)
