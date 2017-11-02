@@ -48,16 +48,17 @@ Sketch
 * High Score Screen
 * Cheat Mode
 * Game Logic
-* Levels
 * Difficulty
 * Basic AI
-* Bombs
 ## B-Level
+* Bomb
 * Real Time Action
 * Sound Effects
 * Advanced AI
 * Power Ups
 ## A-Level
+* Levels
 * Game save/load
 ## Bonus
+* extra ships
 * Bosses
