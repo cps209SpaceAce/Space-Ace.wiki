@@ -33,7 +33,7 @@ There are three difficulties easy, medium, and hard. From easy to hard the enemi
 # Technical Aspects:
 This game runs on windows 10 and has a WPF GUI. It will have a menu, high score board, and about page. From the menu, you can set difficulty and pick a ship. The program saves your progress and allows you pick up where you left off. 
 * Real Time
-*Save - Load
+* Save - Load
 
 Sketch
 ---
