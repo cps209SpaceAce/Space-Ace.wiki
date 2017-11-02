@@ -1,4 +1,4 @@
-
+![](Space-Ace/Images/gameplayConcept.jpg)
 Overview
 ---
 Game Details
