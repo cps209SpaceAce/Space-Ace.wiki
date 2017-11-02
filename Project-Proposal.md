@@ -8,12 +8,6 @@ Game Details
 
 # Game Play:
 You start by selecting a user, ship, and difficulty. Then you can either continue a previous game or start a new one by clicking continue or start respectively. All game play is in real time. Each level is around 1-2 minutes long. You move to the right and there is no way to speed up the level. You can move up, down, left, and right to the borders of the screen. Enemies and obstacles move at you from the right. Your ship can fire straight forward, and you can release bombs that damage everything on the screen. You start out with 3 lives. If you fly into an obstacle or enemy or get hit by enemy fire you lose a life. You win by surviving to the end of the level.
-* 3 Lives
-* Power Ups
-* Bad Guys
-* Mines
-* Asteroid
-
 # Point System:
 You earn points by destroying enemies and obstacles; points are also awarded for the number of lives and bombs you have left at the end of each level. High scores for levels and campaigns are displayed on a high score board accessed from the menu.
 
@@ -23,15 +17,9 @@ There multiple levels each with more enemies than the last. New types of enemies
 
 # Difficulty:
 There are three difficulties easy, medium, and hard. From easy to hard the enemies fire more often, projectiles move faster, and more enemies appear.
-* 3 Difficulty
-* Faster Bullets
-* Faster Rate of Fire
-* More Bad Guys
 
 # Technical Aspects:
-This game runs on windows 10 and has a WPF GUI. It will have a menu, high score board, and about page. From the menu, you can set difficulty and pick a ship. The program saves your progress and allows you pick up where you left off. 
-* Real Time
-* Save - Load
+This game runs on Windows 10 and has a WPF GUI. It will have a menu, high score board, and about page. From the menu, you can set difficulty and pick a ship. The program saves your progress and allows you pick up where you left off. 
 
 Sketch
 ---
