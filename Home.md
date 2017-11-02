@@ -1,4 +1,5 @@
-Welcome to the Space-Ace wiki!
+### Welcome to Space-Ace
+---
 
 Project overview
 
@@ -7,6 +8,7 @@ Game
 Features
 
 Screenshots
+
 [Project Proposal](https://github.com/cps209SpaceAce/Space-Ace/wiki/Project-Proposal)
 
 
