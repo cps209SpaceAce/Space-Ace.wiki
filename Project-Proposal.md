@@ -1,4 +1,4 @@
-![](Space-Ace/Images/gameplayConcept.jpg)
+
 Overview
 ---
 Game Details
@@ -30,6 +30,8 @@ Save - Load
 
 Sketch
 ---
+![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/Images/gameplayConcept.jpg)
+
 # Features
 
 ## C-Level
