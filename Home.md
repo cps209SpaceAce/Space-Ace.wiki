@@ -6,7 +6,7 @@
 
 Game
 ---
-<! --- * Features --->
+<!-- * Features -->
  
 * Screenshots
 
