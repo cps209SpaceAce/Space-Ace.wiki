@@ -18,7 +18,7 @@ You start by selecting a user, ship, and difficulty. Then you can either continu
 You earn points by destroying enemies and obstacles; points are also awarded for the number of lives and bombs you have left at the end of each level. High scores for levels and campaigns are displayed on a high score board accessed from the menu.
 
 # Levels:
-There are three levels each with more enemies than the last. New types of enemies will be intruded each level with the last level including a boss. Each level last around 1-2 minutes.
+There are three levels each with more enemies than the last. New types of enemies will be introduced each level with the last level including a boss. Each level last around 1-2 minutes.
 * 3 Levels
 * With Boss at end
 * Level last a certain amount of time
