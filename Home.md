@@ -24,4 +24,4 @@ Test Plan
 
 Log
 ---
-
+[Meyer's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/MeyerJournal)
