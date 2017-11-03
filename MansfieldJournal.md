@@ -2,4 +2,7 @@
 |Date   | description | time spent|
 |-------|:-------------:|-----------:|
 |10/31/2017  | Brainstormed about the project and picked a game | 50 mins|
-|11/1/2017|Team meeting: talked about proposal| 1 hr|
+|11/1/2017| Team meeting: talked about proposal| 1 hr|
+|11/2/2017| worked on proposal| 1 hr|
+|11/2/2017| Team Meeting: talked about design and proposal| 120 min|
+|11/3/2017| Worked on the proposal speech| 1 hr| 
