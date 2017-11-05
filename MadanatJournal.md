@@ -6,4 +6,5 @@ nov 1, 2017|Planned out proposal and GUI | 1 hr
 nov 1, 2017|Drew game-play sketch|10 mins
 nov 2, 2017|Reviewed proposal, talked about design| 1 hr 20 mins
 nov 2, 2017|Added personal repository with initial design idea | 30 mins
-nov 4, 2014|Meeting, discussed load/save and high scores|40 mins
+nov 4, 2017|Meeting, discussed load/save and high scores|40 mins
+nov 5, 2017|created design for load/save and ISaveable interface|17 mins
