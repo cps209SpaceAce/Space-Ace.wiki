@@ -10,15 +10,16 @@ Gameplay
 ### Menus
 
 * Title Menu
+
 You can choose a ship skin, set the difficulty level, start a new game, or load the last save.
-
 * About Menu
+
 Information about the game creators.
-
 * Help Menu
-Game Instructions on how to play.
 
+Game Instructions on how to play.
 * High Score Menu
+
 The saved list of High Scores.
 
 
