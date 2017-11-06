@@ -15,11 +15,11 @@ Game
 
 Design
 ---
-* Design
+* [Design](https://github.com/cps209SpaceAce/Space-Ace/wiki/Design)
 
-* Game Specification
+* [Game Specification](https://github.com/cps209SpaceAce/Space-Ace/wiki/Game-Specification)
 
-* Road Map
+* [Road Map](https://github.com/cps209SpaceAce/Space-Ace/wiki/Road-Map)
 
 Development
 ---
