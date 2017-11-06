@@ -39,12 +39,11 @@ Sketch
 * Basic AI
 * Basic Combat
 ## B-Level
-* Advanced Combat
 * Real Time Action
+* Advanced Combat
 * Advanced AI
 ## A-Level
-* Levels
 * Game save/load
-## Bonus
 * Ships Skin Selection
+## Bonus
 * Bosses
