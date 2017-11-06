@@ -23,10 +23,11 @@ Design
 
 * [Road Map](https://github.com/cps209SpaceAce/Space-Ace/wiki/Road-Map)
 
+<!-- 
 Development
 ---
 * Test Plan
-
+-->
 Log
 ---
 * [Madanat's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/JMadanatJournal)
