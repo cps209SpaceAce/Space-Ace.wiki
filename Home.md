@@ -19,11 +19,11 @@ Design
 
 * [Design](https://github.com/cps209SpaceAce/Space-Ace/wiki/Design)
 
-* [Road Map](https://github.com/cps209SpaceAce/Space-Ace/wiki/Road-Map)
-
 * [High Score Design](https://github.com/cps209SpaceAce/Space-Ace/wiki/High-Score-Design)
 
-* Serialization Design
+* [Serialization Design](https://github.com/cps209SpaceAce/Space-Ace/wiki/Serialization-Design)
+
+* [Road Map](https://github.com/cps209SpaceAce/Space-Ace/wiki/Road-Map)
 
 Development
 ---
