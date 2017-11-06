@@ -1,1 +1,20 @@
-https://protect.bju.edu/cps/courses/cps209/project/Design.html
+
+# Game Specification
+
+Overview
+---
+
+Gameplay
+---
+## Menus
+
+## Interface and Controls
+
+## Levels and Level Progression
+
+## Scoring
+
+## Difficulty Levels
+
+## Cheat Mode
+
