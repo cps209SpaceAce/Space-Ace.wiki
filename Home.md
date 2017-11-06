@@ -21,6 +21,8 @@ Design
 
 * [Road Map](https://github.com/cps209SpaceAce/Space-Ace/wiki/Road-Map)
 
+* [High Score Design](https://github.com/cps209SpaceAce/Space-Ace/wiki/High-Score-Design)
+
 Development
 ---
 * Test Plan
