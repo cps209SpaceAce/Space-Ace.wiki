@@ -6,17 +6,15 @@ Overview
 
 Gameplay
 ---
-## Menus
+### Menus
 
-### etst
+### Interface and Controls
 
-## Interface and Controls
+### Levels and Level Progression
 
-## Levels and Level Progression
+### Scoring
 
-## Scoring
+### Difficulty Levels
 
-## Difficulty Levels
-
-## Cheat Mode
+### Cheat Mode
 
