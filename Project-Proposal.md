@@ -27,7 +27,7 @@ Sketch
 
 # Features
 
-##B-Level
+## B-Level
 * Title Screen
 * Help Screen
 * About Screen
