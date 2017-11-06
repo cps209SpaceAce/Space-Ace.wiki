@@ -3,7 +3,7 @@
 Design Tuesday November 7
 ---
 |Project Management	|Type	|Developer	|Status|
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| -----:| -------- |
 ||||
 
 Alpha 
