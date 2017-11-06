@@ -27,7 +27,7 @@ Sketch
 
 # Features
 
-## C-Level
+##B-Level
 * Title Screen
 * Help Screen
 * About Screen
@@ -38,12 +38,11 @@ Sketch
 * Sound Effects
 * Basic AI
 * Basic Combat
-## B-Level
 * Real Time Action
-* Advanced Combat
-* Advanced AI
 ## A-Level
 * Game save/load
 * Ships Skin Selection
 ## Bonus
+* Advanced Combat
+* Advanced AI
 * Bosses
