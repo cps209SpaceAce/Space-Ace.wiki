@@ -8,3 +8,4 @@ nov 2, 2017|Reviewed proposal, talked about design| 1 hr 20 mins
 nov 2, 2017|Added personal repository with initial design idea | 30 mins
 nov 4, 2017|Meeting, discussed load/save and high scores|40 mins
 nov 5, 2017|created design for load/save and ISaveable interface|17 mins
+nov 6, 2017|meeting, discussed design|1 hr 20 mins
