@@ -9,9 +9,11 @@ Game
 
 * [Project Proposal](https://github.com/cps209SpaceAce/Space-Ace/wiki/Project-Proposal)
 
+<!-- 
 * Instructions
 
 * Screenshots
+-->
 
 Design
 ---
