@@ -6,3 +6,5 @@
 |11/2/2017| worked on proposal| 1 hr|
 |11/2/2017| Team Meeting: talked about design and proposal| 120 min|
 |11/3/2017| Worked on the proposal speech| 1 hr| 
+|11/3/2017| talked with Robert about high scores| 25 min|
+|11/4/2017| worked on the Model and diagram| 1 hr|
