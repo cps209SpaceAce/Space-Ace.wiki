@@ -18,7 +18,7 @@ Alpha
 |Title Screen|Required|...|not started|
 |Help Screen|Required|...|not started|
 |About Screen|Required|...|not started|
-|Real Time Action|Required|...|not started|
+|Basic Animation|Required|...|not started|
 
 
 Beta
