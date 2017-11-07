@@ -19,6 +19,7 @@ Alpha
 |Help Screen|Required|...|not started|
 |About Screen|Required|...|not started|
 |Basic Animation|Required|...|not started|
+|Simple Game Logic|Required|...|not started|
 
 
 Beta
