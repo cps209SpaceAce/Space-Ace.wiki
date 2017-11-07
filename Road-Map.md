@@ -42,7 +42,6 @@ Final Release
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-
 |Advanced Combat|Bonus|...|not started|
 |Advanced AI|Bonus|...|not started|
 |Bosses|Bonus|...|not started|
