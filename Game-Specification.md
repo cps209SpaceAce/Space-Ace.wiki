@@ -60,7 +60,7 @@ There will be a few different types of AI.
 
 * Asteroids - Cannot be destroyed and will slowly move.
 
-* Mines - ???
+* Mines - Can be destroyed and will blow up if the players comes close enough.
 
 * Basic Ships - Can be destroyed, will slowly move in a straight line, and shoot in a straight line.
 
