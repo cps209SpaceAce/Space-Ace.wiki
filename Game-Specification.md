@@ -53,3 +53,21 @@ There will be 3 levels of Difficulty(Easy, Medium, Hard). From easy to hard the 
 ### Cheat Mode
 
 If the user enables Cheat Mode, he will not be to take damage while playing. He will also be granted an unlimited amount of bombs. This will disable the ability to be placed on the High Score when the user wins.
+
+### AI
+
+There will be a few different types of AI.
+
+* Asteroids - Cannot be destroyed and will slowly move.
+
+* Mines - ???
+
+* Basic Ships - Can be destroyed, will slowly move in a straight line, and shoot in a straight line.
+
+* Special Ships - Can be destroyed, will have different movement and shooting patterns like
+- Move in a group formation.
+- Shoot homing missiles.
+- Move rapidly up and down.
+- Extra Health
+
+* Boss - Will stay on the right side of the screen and have special aiming patterns. Will have a lot of health.
