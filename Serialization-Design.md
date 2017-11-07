@@ -15,22 +15,25 @@ Data will be saved into a file named "SaveData.txt".
 
 Example format for a SaveData.txt file:
 
-[enemies]
-asteroid,100,20,30                     ;ENEMY TYPE, HEALTH, X position,Y position
-formation,100,22,50,SinWave            
-[end]
-[queuedEnemies]
-asteroid,100,35,1700                   ;ENEMY TYPE, HEALTH, X position,Y position
-[end]
-[playerBullets]
-30,22                                  ;X position, Y position
-[end]
-[enemyBullets]
-56,20
-[end]
-[powerUps]
-Extra Life, 54, 43
-[player]
-Player Name,20,20,3,Phantom Drive
+`[enemies]`
+`asteroid,100,30,20                     ;ENEMY TYPE, HEALTH, X position,Y position           `
+`[end]`
+`[queuedEnemies]`
+`asteroid,100,30,20                     ;ENEMY TYPE, HEALTH, X position,Y position`
+`[end]`
+`[playerBullets]`
+`30,20                                  ;X position, Y position`
+`[end]`
+`[powerUp]`
+`invisiblast,30,20`
+`[enemyBullets]`
+`30,20"`
+`[end]`
+`[player]`
+`unnamed,100,0,0,none`
+`[end]`
+`[defaults]`
+`0,DEFAULTSPEED,0`
+`[end]`
 
 
