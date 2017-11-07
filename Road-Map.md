@@ -37,9 +37,6 @@ Final Release
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-
-
-
 |Game Logic|Required|...|not started|
 |Difficulty|Required|...|not started|
 |Sound Effects|Required|...|not started|
