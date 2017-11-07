@@ -27,24 +27,22 @@ Beta
 | ------------- |:-------------:| -----:| -------- |
 |High Score Screen|Required|...|not started|
 |Cheat Mode|Required|...|not started|
-
-Release Candidate
----
-|Project Management	|Type	|Developer	|Status|
-| ------------- |:-------------:| -----:| -------- |
-
-Final Release
----
-|Project Management	|Type	|Developer	|Status|
-| ------------- |:-------------:| -----:| -------- |
 |Game Logic|Required|...|not started|
 |Difficulty|Required|...|not started|
 |Sound Effects|Required|...|not started|
 |Basic AI|Required|...|not started|
 |Basic Combat|Required|...|not started|
+Release Candidate
+---
+|Project Management	|Type	|Developer	|Status|
+| ------------- |:-------------:| -----:| -------- |
 |Game save/load|Required|...|not started|
-|Title Screen|Required|Joanna|not started|
 |Ships Skin Selection|Required|...|not started|
+Final Release
+---
+|Project Management	|Type	|Developer	|Status|
+| ------------- |:-------------:| -----:| -------- |
+
 |Advanced Combat|Bonus|...|not started|
 |Advanced AI|Bonus|...|not started|
 |Bosses|Bonus|...|not started|
