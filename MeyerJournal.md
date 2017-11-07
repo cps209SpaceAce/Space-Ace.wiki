@@ -11,3 +11,5 @@ This is a journal of Robert T. Meyer
 | November 3, 2017| Team Planning | 60|
 | November 4, 2017| Team Meeting: Load/Save| 40|
 | November 4, 2017| High Score| 30|
+| November 6, 2017| Team Meeting: Design| 80|
+| November 6, 2017| High Score Unit Tests and Wiki| |
