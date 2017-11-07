@@ -7,7 +7,7 @@ Design Tuesday November 7
 |Model Diagram|Required|Noah|working on it|
 |High Score Manager|Required|Robert|working on it|
 |Load/Save and Serialization|Required|Joanna|working on it|
-|Road Map wiki page|Required|Noah|working on it|
+|Road Map Wiki page|Required|Noah|working on it|
 |Game Specifications|Required|Robert|working on it|
 
 
@@ -15,11 +15,11 @@ Alpha
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Title Screen|Required|...|not started|
-|Help Screen|Required|...|not started|
-|About Screen|Required|...|not started|
-|Basic Animation|Required|...|not started|
-|Player Movement|Required|...|not started|
+|Title Screen|Required|Robert Meyer|not started|
+|Help Screen|Required|Robert Meyer|not started|
+|About Screen|Required|Robert Meyer|not started|
+|Basic Animation|Required|Noah Mansfield|not started|
+|Player Movement|Required|Joanna Madanat|not started|
 
 
 Beta
