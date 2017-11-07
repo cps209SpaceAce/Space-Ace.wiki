@@ -8,19 +8,17 @@ Space Ace is a Side-Scroller Space Shooter where you must kill and survive until
 Gameplay
 ---
 ### Menus
+Title Menu
+* You can choose a ship skin, set the difficulty level, start a new game, or load the last save.
 
-* Title Menu
+About Menu
+* Information about the game creators.
 
-You can choose a ship skin, set the difficulty level, start a new game, or load the last save.
-* About Menu
+Help Menu
+* Game Instructions on how to play.
 
-Information about the game creators.
-* Help Menu
-
-Game Instructions on how to play.
-* High Score Menu
-
-The list of High Scores based on score.
+High Score Menu
+* The list of High Scores based on score.
 
 
 ### Interface and Controls
