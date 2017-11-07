@@ -11,21 +11,22 @@ Design Tuesday November 7
 |Game Specifications|Required|Robert|working on it|
 
 
-Alpha 
+Alpha - 
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Title Screen|Required|Robert Meyer|not started|
-|Help Screen|Required|Robert Meyer|not started|
-|About Screen|Required|Robert Meyer|not started|
-|Basic Animation|Required|Noah Mansfield|not started|
-|Player Movement|Required|Joanna Madanat|not started|
+|Basic Animation|Required|Noah Mansfield & Robert Meyer|not started|
+|Player Movement|Required|Noah Mansfield|not started|
+|Entity Movement|Required|Joanna Madanat|not started|
 
 
 Beta
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
+|Help Screen|Required|Robert Meyer|not started|
+|About Screen|Required|Robert Meyer|not started|
 |High Score Screen|Required|...|not started|
 |Cheat Mode|Required|...|not started|
 |Game Logic|Required|...|not started|
