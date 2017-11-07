@@ -9,11 +9,10 @@ The load file contains the following information:
 * Current score.
 * Speed.
 
-Note: Formation type AIs will also include their FlightPath instance variable
+_Note: Formation type AIs will also include their FlightPath instance variable_
 
-Data will be saved into a file named "SaveData.txt".
-
-Example format for a SaveData.txt file:
+Data will be saved into a file named "**SaveData.txt**".
+Example format for a SaveData.txt file (Based on SaveManager Unit Tests)
 
 [enemies]
 <br>asteroid,100,30,20        
