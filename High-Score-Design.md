@@ -1,4 +1,4 @@
-links to the high score class in the source code repository.
+links to the high score class in the source code repository.<br>
 [Code](Space-Ace/SpaceAce/Model/HighScoreManager.cs)<br>
 [Unit tests](Space-Ace/SpaceAce/UnitTests/HighScoreTest.cs)<br>
 
