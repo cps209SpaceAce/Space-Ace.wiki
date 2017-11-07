@@ -14,6 +14,7 @@ Design Tuesday November 7
 Alpha 
 ---
 <!-- |Project Management	|Type	|Developer	|Status| -->
+|Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Title Screen|Required|...|not started|
 |Help Screen|Required|...|not started|
