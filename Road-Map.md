@@ -32,12 +32,14 @@ Beta
 |Sound Effects|Required|...|not started|
 |Basic AI|Required|...|not started|
 |Basic Combat|Required|...|not started|
+
 Release Candidate
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Game save/load|Required|...|not started|
 |Ships Skin Selection|Required|...|not started|
+
 Final Release
 ---
 |Project Management	|Type	|Developer	|Status|
