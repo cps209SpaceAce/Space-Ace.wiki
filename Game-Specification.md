@@ -47,7 +47,7 @@ The top players will be recorded on the High Score Page.
 
 ### Difficulty Levels
 
-There will be 3 levels of Difficulty(Easy, Medium, Hard). From easy to hard the enemies fire more often, projectiles move faster, and more enemies appear. The difficulty will increase the players score.
+There will be 3 levels of Difficulty (Easy, Medium, Hard). From easy to hard the enemies fire more often, projectiles move faster, and more enemies appear. The difficulty will increase the players score.
 
 ### Cheat Mode
 
