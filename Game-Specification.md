@@ -51,7 +51,7 @@ There will be 3 levels of Difficulty (Easy, Medium, Hard). From easy to hard the
 
 ### Cheat Mode
 
-If the user enables Cheat Mode, he will not be to take damage while playing. He will also be granted an unlimited amount of bombs. This will disable the ability to be placed on the High Score when the user wins.
+If the user enables Cheat Mode, he will be able to take damage while playing. He will also be granted an unlimited amount of bombs. This will disable the ability to be placed on the High Score when the user wins.
 
 ### AI
 
