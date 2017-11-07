@@ -65,9 +65,9 @@ There will be a few different types of AI.
 * Basic Ships - Can be destroyed, will slowly move in a straight line, and shoot in a straight line.
 
 * Special Ships - Can be destroyed, will have different movement and shooting patterns like
-- Move in a group formation.
-- Shoot homing missiles.
-- Move rapidly up and down.
-- Extra Health
+   Move in a group formation.
+   Shoot homing missiles.
+   Move rapidly up and down.
+   Extra Health
 
 * Boss - Will stay on the right side of the screen and have special aiming patterns. Will have a lot of health.
