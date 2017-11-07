@@ -39,7 +39,7 @@ Release Candidate
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Game save/load|Required|...|not started|
-|Ships Skin Selection|Required|...|not started|
+|Ships Skin Selection|Bonus|...|not started|
 
 Final Release
 ---
