@@ -15,25 +15,27 @@ Data will be saved into a file named "SaveData.txt".
 
 Example format for a SaveData.txt file:
 
-`[enemies]`</br>
-`asteroid,100,30,20                     ;ENEMY TYPE, HEALTH, X position,Y position           `
-`[end]`
-`[queuedEnemies]`
-`asteroid,100,30,20                     ;ENEMY TYPE, HEALTH, X position,Y position`
-`[end]`
-`[playerBullets]`
-`30,20                                  ;X position, Y position`
-`[end]`
-`[powerUp]`
-`invisiblast,30,20`
-`[enemyBullets]`
-`30,20"`
-`[end]`
-`[player]`
-`unnamed,100,0,0,none`
-`[end]`
-`[defaults]`
-`0,DEFAULTSPEED,0`
-`[end]`
+[enemies]
+<br>asteroid,100,30,20        
+[end]<br>
+[queuedEnemies]<br>
+asteroid,100,30,20<br>
+[end]<br>
+[playerBullets]<br>
+30,20<br>
+[end]<br>
+[enemyBullets]<br>
+30,20<br>
+[end]<br>
+[powerUp]<br>
+invisiblast,30,20<br>
+[end]<br>
+[player]<br>
+unnamed,100,0,0,none<br>
+[end]<br>
+[defaults]<br>
+0,DEFAULTSPEED,0<br>
+[end]<br>
 
-
+At the end of retreaving the data from the file, the Save() function returns a GameController class with the
+updated information to replace the current one.
