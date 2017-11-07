@@ -15,7 +15,7 @@ Data will be saved into a file named "SaveData.txt".
 
 Example format for a SaveData.txt file:
 
-`[enemies]`
+`[enemies]`</br>
 `asteroid,100,30,20                     ;ENEMY TYPE, HEALTH, X position,Y position           `
 `[end]`
 `[queuedEnemies]`
