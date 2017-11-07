@@ -30,6 +30,7 @@ The game screen displays the player's current lives left, bombs left, current sc
 * Space will make the player's ship shoot toward the right. 
 * 'X' will use one of the player's bombs. 
 * 'Z' will use the player's stored power-up.
+* 'ESC' will open the pause menu.
 
 ### Levels and Level Progression
 
