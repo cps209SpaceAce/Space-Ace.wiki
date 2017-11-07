@@ -42,7 +42,6 @@ Final Release
 |Sound Effects|Required|...|not started|
 |Basic AI|Required|...|not started|
 |Basic Combat|Required|...|not started|
-
 |Game save/load|Required|...|not started|
 |Title Screen|Required|Joanna|not started|
 |Ships Skin Selection|Required|...|not started|
