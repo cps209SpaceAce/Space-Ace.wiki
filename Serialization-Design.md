@@ -27,14 +27,8 @@ asteroid,100,30,20<br>
 [playerBullets]<br>
 30,20<br>
 [end]<br>
-[enemyBullets]<br>
-30,20<br>
-[end]<br>
-[powerUp]<br>
-invisiblast,30,20<br>
-[end]<br>
 [player]<br>
-unnamed,100,0,0,none<br>
+100,0,0,none<br>
 [end]<br>
 [defaults]<br>
 0,DEFAULTSPEED,0<br>
