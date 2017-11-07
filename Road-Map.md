@@ -19,26 +19,13 @@ Alpha
 |Title Screen|Required|...|not started|
 |Help Screen|Required|...|not started|
 |About Screen|Required|...|not started|
-|High Score Screen|Required|...|not started|
-|Cheat Mode|Required|...|not started|
-|Game Logic|Required|...|not started|
-|Difficulty|Required|...|not started|
-|Sound Effects|Required|...|not started|
-|Basic AI|Required|...|not started|
-|Basic Combat|Required|...|not started|
 |Real Time Action|Required|...|not started|
-|Game save/load|Required|...|not started|
-|Title Screen|Required|Joanna|not started|
-|Ships Skin Selection|Required|...|not started|
-|Advanced Combat|Bonus|...|not started|
-|Advanced AI|Bonus|...|not started|
-|Bosses|Bonus|...|not started|
-
 
 
 Beta
 ---
-
+|High Score Screen|Required|...|not started|
+|Cheat Mode|Required|...|not started|
 
 Release Candidate
 ---
@@ -46,3 +33,19 @@ Release Candidate
 
 Final Release
 ---
+
+
+
+
+|Game Logic|Required|...|not started|
+|Difficulty|Required|...|not started|
+|Sound Effects|Required|...|not started|
+|Basic AI|Required|...|not started|
+|Basic Combat|Required|...|not started|
+
+|Game save/load|Required|...|not started|
+|Title Screen|Required|Joanna|not started|
+|Ships Skin Selection|Required|...|not started|
+|Advanced Combat|Bonus|...|not started|
+|Advanced AI|Bonus|...|not started|
+|Bosses|Bonus|...|not started|
