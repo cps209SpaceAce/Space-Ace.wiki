@@ -1,5 +1,7 @@
 Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/SpaceAce/ClassDiagram1.png?raw=true)
+[Game Model code](https://github.com/cps209SpaceAce/Space-Ace/tree/master/SpaceAce/Model)
 
+[Unit tests](https://github.com/cps209SpaceAce/Space-Ace/blob/master/SpaceAce/UnitTests/Model_tests.cs)
 # Gamecontroller
 * Controls the game state and handles user input sent from the window class
 ## Properties
