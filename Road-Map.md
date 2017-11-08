@@ -15,38 +15,38 @@ Alpha -
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Title Screen|Required|Robert Meyer|not started|
-|Basic Animation|Required|Noah Mansfield & Robert Meyer|not started|
-|Player Movement|Required|Noah Mansfield|not started|
-|Entity Movement|Required|Joanna Madanat|not started|
+|Title Screen|Required|Robert Meyer|Not started|
+|Basic Animation|Required|Noah Mansfield & Robert Meyer|Not started|
+|Player Movement|Required|Noah Mansfield|Not started|
+|Entity Movement|Required|Joanna Madanat|Not started|
 
 
 Beta
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Help Screen|Required|Robert Meyer|not started|
-|About Screen|Required|Robert Meyer|not started|
-|High Score Screen|Required|...|not started|
-|Cheat Mode|Required|...|not started|
-|Game Logic|Required|...|not started|
-|Difficulty|Required|...|not started|
-|Sound Effects|Required|...|not started|
-|Basic AI|Required|...|not started|
-|Basic Combat|Required|...|not started|
-|Game save/load|Required|...|not started|
+|Help Screen|Required|Robert Meyer|Not started|
+|About Screen|Required|Robert Meyer|Not started|
+|High Score Screen|Required|...|Not started|
+|Cheat Mode|Required|...|Not started|
+|Game Logic|Required|...|Not started|
+|Difficulty|Required|...|Not started|
+|Sound Effects|Required|...|Not started|
+|Basic AI|Required|...|Not started|
+|Basic Combat|Required|...|Not started|
+|Game save/load|Required|...|Not started|
 
 Release Candidate
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Power-Ups|Bonus|...|not started|
-|Ships Skin Selection|Bonus|...|not started|
+|Power-Ups|Bonus|...|Not started|
+|Ships Skin Selection|Bonus|...|Not started|
 
 Final Release
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 
-|Advanced AI|Bonus|...|not started|
-|Bosses|Bonus|...|not started|
+|Advanced AI|Bonus|...|Not started|
+|Bosses|Bonus|...|Not started|
