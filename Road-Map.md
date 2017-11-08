@@ -4,10 +4,10 @@ Design Tuesday November 7
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Model Diagram|Required|Noah|working on it|
-|High Score Manager|Required|Robert|working on it|
-|Load/Save and Serialization|Required|Joanna|working on it|
-|Road Map Wiki page|Required|Noah|working on it|
+|Model Diagram|Required|Noah|In Progress|
+|High Score Manager|Required|Robert|Completed|
+|Load/Save and Serialization|Required|Joanna|Completed|
+|Road Map Wiki page|Required|Noah|Completed|
 |Game Specifications|Required|Robert|Completed|
 
 
