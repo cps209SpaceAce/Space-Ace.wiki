@@ -31,11 +31,13 @@ Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/diagram/C
 # Entity
 * Class to handle moving across the screen and handle object destruction.
 ### Properties
+
 * health - Entity hit points left
 * hitbox - Area of collision
 * loc - Point of x and y of Entity
 * speed - Movement speed of Entity
 ### Methods
+
 * Hit - Is called when entity is hit by something.
 * UpdatePosition - Updates the entity position based on type
 
@@ -45,7 +47,8 @@ Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/diagram/C
 
 # AI
 * class that controls firing (making bullet objects) and movement
-## Properties
+### Properties
+
 * FlightPath - holds an enum type that determins the pattern of flight
 
 # Formation
@@ -54,6 +57,7 @@ Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/diagram/C
 # Tracker
 * class that tracks the players movement and only fires directly at the player
 ## Properties
+
 * target - a reference to the another entity being targeted
 
 # Boss
