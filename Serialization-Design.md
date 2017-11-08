@@ -1,6 +1,6 @@
 Link to corresponding code:
-* [GameController](Space-Ace/SpaceAce/Model/GameController.cs)
-* [Unit tests](Space-Ace/SpaceAce/UnitTests/SaveLoadTests.cs)
+* [GameController](https://github.com/cps209SpaceAce/Space-Ace/blob/master/SpaceAce/Model/GameController.cs)
+* [Unit tests](https://github.com/cps209SpaceAce/Space-Ace/blob/master/SpaceAce/UnitTests/SaveLoadTests.cs)
 
 The load file contains the following information:
 * Enemies left in list that have not been created and each of their types, their health, and location.
