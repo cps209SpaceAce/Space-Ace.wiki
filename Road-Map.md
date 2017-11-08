@@ -8,7 +8,7 @@ Design Tuesday November 7
 |High Score Manager|Required|Robert|working on it|
 |Load/Save and Serialization|Required|Joanna|working on it|
 |Road Map Wiki page|Required|Noah|working on it|
-|Game Specifications|Required|Robert|working on it|
+|Game Specifications|Required|Robert|Completed|
 
 
 Alpha - 
