@@ -13,19 +13,19 @@ Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/diagram/C
 * world - reference to a class to hold state data; this will probably be removed
 * score - a int to hold the players current score
 ## Methods
-* GameController - creates an instance of GameController and sets the instance vars to the apropreate level
+* GameController - Creates an instance of GameController and sets the instance vars to the apropreate level
 * Load - Loads a game state from disk
-* Save - saves the game state to disk
-* Updatplayer - passes the user input to the player via enum type
-* UpdateWorld - updates the location of every object in the world and check
+* Save - Saves the game state to disk
+* Updatplayer - Passes the user input to the player via enum type
+* UpdateWorld - Updates the location of every object in the world and check
 
 
 # Levels
 * class to handle creating the levels with correct difficulty
-## methods
-* Level1 - creates level 1
-* Level2 - creates level 2
-* Level3 - creates level 3
+## Methods
+* Level1 - Creates level 1
+* Level2 - Creates level 2
+* Level3 - Creates level 3
 
 
 # Entity
@@ -36,7 +36,6 @@ Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/diagram/C
 * loc - Point of x and y of Entity
 * speed - Movement speed of Entity
 ### Methods
-* Entity - Constructor
 * Hit - Is called when entity is hit by something.
 * UpdatePosition - Updates the entity position based on type
 
