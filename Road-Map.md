@@ -11,7 +11,7 @@ Design Tuesday November 7
 |Game Specifications|Required|Robert|Completed|
 
 
-Alpha - 
+Alpha - November 13, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
@@ -21,7 +21,7 @@ Alpha -
 |Entity Movement|Required|Joanna Madanat|Not started|
 
 
-Beta
+Beta - November 20, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
@@ -36,17 +36,16 @@ Beta
 |Basic Combat|Required|...|Not started|
 |Game save/load|Required|...|Not started|
 
-Release Candidate
+Release Candidate - November 29, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Power-Ups|Bonus|...|Not started|
 |Ships Skin Selection|Bonus|...|Not started|
 
-Final Release
+Final Release - December 4, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-
 |Advanced AI|Bonus|...|Not started|
 |Bosses|Bonus|...|Not started|
