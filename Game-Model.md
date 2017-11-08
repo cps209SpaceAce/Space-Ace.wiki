@@ -46,26 +46,29 @@ Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/diagram/C
 * moves across the screen in a straight line
 
 # AI
-* class that controls firing (making bullet objects) and movement
+* Class that controls firing (making bullet objects) and movement
 ### Properties
 
 * FlightPath - holds an enum type that determins the pattern of flight
 
 # Formation
-* class that flies in special patterns
+* Class that flies in special patterns
 
 # Tracker
-* class that tracks the players movement and only fires directly at the player
+* Class that tracks the players movement and only fires directly at the player
 ### Properties
 
 * target - a reference to the another entity being targeted
 
 # Boss
-* class to control the behavior of a boss
+* Class to control the behavior of a boss
 # Powerup
-* class to move accros the screen and give the player a powerup for destroying
+* Class to move accros the screen and give the player a powerup for destroying
 # Player
-* class to control player movment based on user input and keep track of lives as well as created bullet objects
+* Class to control player movment based on user input and keep track of lives as well as created bullet objects
+### Methods
+* Powerup - Activates the power when the user presses 'z'
+
 ### Properties
 
 * bombs - int number of bombs left
@@ -85,6 +88,9 @@ Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/diagram/C
 
 
 # Bullet
+* Entity that does damage to other entities
+### Properties
+* ID - Hold
 ### ID
 ## Tracking
 ### target
