@@ -16,7 +16,8 @@ Alpha - November 13, 2017
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Title Screen|Required|Robert Meyer|Not started|
-|Basic Animation|Required|Noah Mansfield & Robert Meyer|Not started|
+|Basic Animation in GUI|Required|Robert Meyer|Not started|
+|Basic Animation Logic|Required|Noah Mansfield|Not started|
 |Player Movement|Required|Noah Mansfield|Not started|
 |Entity Movement|Required|Joanna Madanat|Not started|
 
