@@ -8,3 +8,6 @@
 |11/3/2017| Worked on the proposal speech| 1 hr| 
 |11/3/2017| talked with Robert about high scores| 25 min|
 |11/4/2017| worked on the Model and diagram| 1 hr|
+|11/6/2017| Team Meeting: Design| 80 min|
+|11/7/2017| Team Meeting: Finished Design| 90 min|
+|11/7/2017| Finished Model Design| 40 min|
