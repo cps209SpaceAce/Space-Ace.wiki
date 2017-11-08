@@ -56,7 +56,7 @@ Game Model ![](https://github.com/cps209SpaceAce/Space-Ace/blob/master/diagram/C
 
 # Tracker
 * class that tracks the players movement and only fires directly at the player
-## Properties
+### Properties
 
 * target - a reference to the another entity being targeted
 
