@@ -27,25 +27,26 @@ Beta - November 20, 2017
 | ------------- |:-------------:| -----:| -------- |
 |Help Screen|Required|Robert Meyer|Not started|
 |About Screen|Required|Robert Meyer|Not started|
-|High Score Screen|Required|...|Not started|
-|Cheat Mode|Required|...|Not started|
-|Game Logic|Required|...|Not started|
-|Difficulty|Required|...|Not started|
-|Sound Effects|Required|...|Not started|
-|Basic AI|Required|...|Not started|
-|Basic Combat|Required|...|Not started|
-|Game save/load|Required|...|Not started|
+|High Score Screen|Required|Robert Meyer|Not started|
+|Cheat Mode|Required|Joanna Madanat|Not started|
+|Combat Logic|Required|Noah Mansfield|Not started|
+|Difficulty|Required|Noah Mansfield|Not started|
+|Sound Effects|Required|Joanna Madanat|Not started|
+|Basic AI|Required|Noah Mansfield|Not started|
+|Basic Shooting|Required|Robert Meyer|Not started|
+|Game save/load|Required|Joanna Madanat|Not started|
 
 Release Candidate - November 29, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Power-Ups|Bonus|...|Not started|
-|Ships Skin Selection|Bonus|...|Not started|
+
 
 Final Release - December 4, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Advanced AI|Bonus|...|Not started|
-|Bosses|Bonus|...|Not started|
+|Ships Skin Selection|Bonus|Robert Meyer|Not started|
+|Advanced AI|Bonus|Noah Mansfield|Not started|
+|Bosses|Bonus|Joanna Madanat|Not started|
