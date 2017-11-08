@@ -30,7 +30,7 @@ Development
 -->
 Log
 ---
-* [Madanat's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/JMadanatJournal)
+* [Madanat's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/MadanatJournal)
 
 * [Mansfield's Journal](https://github.com/cps209SpaceAce/Space-Ace/wiki/MansfieldJournal)
 
