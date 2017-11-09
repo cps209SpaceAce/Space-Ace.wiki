@@ -31,7 +31,7 @@ Beta - November 20, 2017
 |Cheat Mode|Required|Joanna Madanat|Not started|
 |Level design|Optional|Robert Meyer|
 |Combat Logic|Optional|Noah Mansfield|Not started|
-|Difficulty|Required|Noah Mansfield & Robert Meyer & Joanna Madanat|Not started|
+|Difficulty|Required|Noah Mansfield, Robert Meyer, Joanna Madanat|Not started|
 |Sound Effects|Required|Robert Meyer|Not started|
 |Advanced AI|Optional|Joanna Madanat|Not started|
 
@@ -41,7 +41,7 @@ Release Candidate - November 29, 2017
 | ------------- |:-------------:| -----:| -------- |
 |Power-Ups|Bonus|Noah Mansfield|Not started|
 |Ships Skin Selection|Bonus|Robert Meyer|Not started|
-|Bosses|Bonus|Noah Mansfield & Robert Meyer & Joanna Madanat|Not started|
+|Bosses|Bonus|Noah Mansfield, Robert Meyer, Joanna Madanat|Not started|
 
 Final Release - December 4, 2017
 ---
