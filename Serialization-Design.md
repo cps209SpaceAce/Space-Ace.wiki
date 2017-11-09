@@ -5,8 +5,8 @@ Link to corresponding code:
 The load file contains the following information:
 * Enemies on screen and each of their types, their health, and location.
 * Enemies left in list that have not been created and each of their types, their health, and location.
-* Player's bullets and their locations.
 * Name of player and player's location, lives left, current power-up.
+* Player's bullets and their locations.
 * Current level.
 * Current score.
 * Speed.
@@ -22,11 +22,11 @@ Example format for a SaveData.txt file (Based on SaveManager Unit Tests)
 [queuedEnemies]<br>
 asteroid,100,30,20<br>
 [end]<br>
-[playerBullets]<br>
-30,20<br>
-[end]<br>
 [player]<br>
 100,0,0,none<br>
+[end]<br>
+[playerBullets]<br>
+30,20<br>
 [end]<br>
 [defaults]<br>
 0,DEFAULTSPEED,0<br>
