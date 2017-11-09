@@ -13,3 +13,4 @@
 |11/7/2017| Finished Model Design| 40 min|
 |11/8/2017| updated Road map and talked about code with Robert|30 min|
 |11/8/2017| Worked on the animation| 45 min|
+|11/8/2017| Completed basic animation and control for the player|100 min|
