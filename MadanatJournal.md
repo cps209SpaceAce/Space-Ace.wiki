@@ -11,3 +11,4 @@ nov 5, 2017|created design for load/save and ISaveable interface|17 mins
 nov 6, 2017|meeting, discussed design|1 hr 20 mins
 nov 6, 2017|Created load/save unit tests and updated serialization wiki| 1 hr 10 mins
 nov 7, 2017|meeting, worked on wikis and code| 1 hr 30 mins
+nov 11, 2017|Implemented save() method, made ISrializable interface| 1 hr 26 mins
