@@ -3,8 +3,8 @@ Link to corresponding code:
 * [Unit tests](https://github.com/cps209SpaceAce/Space-Ace/blob/master/SpaceAce/UnitTests/SaveLoadTests.cs)
 
 The load file contains the following information:
-* Enemies left in list that have not been created and each of their types, their health, and location.
 * Enemies on screen and each of their types, their health, and location.
+* Enemies left in list that have not been created and each of their types, their health, and location.
 * Player's bullets and their locations.
 * Enemy's bullets and their locations.
 * Power ups on screen (if there are any), their location and type
