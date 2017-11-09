@@ -15,3 +15,4 @@ This is a journal of Robert T. Meyer
 | November 6, 2017| High Score Unit Tests and Wiki| 30|
 | November 7, 2017| Team Meeting: Finished Design| 90|
 | November 7, 2017| Finished Design| 60|
+| November 9, 2017| Worked on Levels, GUI, and Movement| 180|
