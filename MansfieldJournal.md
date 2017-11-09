@@ -11,3 +11,5 @@
 |11/6/2017| Team Meeting: Design| 80 min|
 |11/7/2017| Team Meeting: Finished Design| 90 min|
 |11/7/2017| Finished Model Design| 40 min|
+|11/8/2017| updated Road map and talked about code with Robert|30 min|
+|11/8/2017| Worked on the animation| 45 min|
