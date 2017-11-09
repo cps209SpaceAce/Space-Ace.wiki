@@ -29,11 +29,11 @@ Beta - November 20, 2017
 |Help Screen|Required|Joanna Madanat|Not started|
 |About Screen|Required|Joanna Madanat|Not started|
 |Cheat Mode|Required|Joanna Madanat|Not started|
-|Level design|Optional| Robert Meyer|
+|Level design|Optional|Robert Meyer|
 |Combat Logic|Optional|Noah Mansfield|Not started|
 |Difficulty|Required|Noah Mansfield & Robert Meyer & Joanna Madanat|Not started|
 |Sound Effects|Required|Robert Meyer|Not started|
-|Advanced AI|Optional|Joanna Madanat|Not started |
+|Advanced AI|Optional|Joanna Madanat|Not started|
 
 Release Candidate - November 29, 2017
 ---
