@@ -45,6 +45,12 @@ There will be 2 levels and a boss in the game. When the player selects new game 
 
 The top players will be recorded on the High Score Page.
 
+| Event        | When           | Points |
+| ------------- |:-------------:| -----:|
+| Kill| on kill | +50|
+| Lives| At end of level| Lives Left * 300|
+| Bombs| At end of level| Bombs Left * 250|
+
 ### Difficulty Levels
 
 There will be 3 levels of Difficulty (Easy, Medium, Hard). From easy to hard the enemies fire more often, projectiles move faster, and more enemies appear. The difficulty will increase the players score.
