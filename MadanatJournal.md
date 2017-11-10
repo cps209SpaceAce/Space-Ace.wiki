@@ -13,3 +13,4 @@ nov 6, 2017|Created load/save unit tests and updated serialization wiki| 1 hr 10
 nov 7, 2017|meeting, worked on wikis and code| 1 hr 30 mins
 nov 8, 2017|Implemented save() method, made ISrializable interface| 1 hr 26 mins
 nov 9, 2017|added json.net, altered some save unit tests | 36 mins
+nov 10, 2017|wrote about screen, continued with load| 50 mins
