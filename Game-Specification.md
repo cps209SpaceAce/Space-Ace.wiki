@@ -46,7 +46,7 @@ The top players will be recorded on the High Score Page.
 | Lives| At end of level| Lives Left * 300 * Difficulty Bonus|
 | Bombs| At end of level| Bombs Left * 250 * Difficulty Bonus|
 
-| Difficulty        | When |
+| Difficulty        | Bonus|
 | ------------- |:-------------:|
 |Easy|   Score * 1.0|
 |Medium| Score * 1.2|
