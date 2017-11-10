@@ -36,20 +36,21 @@ There will be 2 levels and a boss in the game. When the player selects new game 
 
 ### Scoring
 
- Scoring if based on -
-* how many kills the player gets.
-
-* how many bombs and lives are left at the end of each level.
-
-* what difficulty it is on.
+Scoring if based on how many kills the player gets,how many bombs and lives are left at the end of each level, what difficulty it is on.
 
 The top players will be recorded on the High Score Page.
 
 | Event        | When           | Points |
 | ------------- |:-------------:| -----:|
-| Kill| on kill | +50|
-| Lives| At end of level| Lives Left * 300|
-| Bombs| At end of level| Bombs Left * 250|
+| Kill| on kill | 50 * Difficulty Bonus|
+| Lives| At end of level| Lives Left * 300 * Difficulty Bonus|
+| Bombs| At end of level| Bombs Left * 250 * Difficulty Bonus|
+
+| Difficulty        | When |
+| ------------- |:-------------:|
+|Easy|   Score * 1.0|
+|Medium| Score * 1.2|
+|Hard|   Score * 1.5|
 
 ### Difficulty Levels
 
