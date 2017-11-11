@@ -20,7 +20,7 @@ Alpha - November 13, 2017
 |Player Movement|Required|Noah Mansfield|In progress|
 |Entity Movement|Required|Robert Meyer|In progress|
 |Game save/load|Required|Joanna Madanat|in progress|
-|High Score Screen|Required|Joanna Madanat|not started|
+|High Score Screen|Required|Joanna Madanat|in progress|
 
 Beta - November 20, 2017
 ---
