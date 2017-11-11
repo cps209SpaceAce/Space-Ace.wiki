@@ -15,3 +15,5 @@
 |11/8/2017| Worked on the animation| 45 min|
 |11/8/2017| Completed basic animation and control for the player|100 min|
 |11/10/2017|Team Meeting|50 min|
+|11/10/2017| Talked with Robert about display tactics|35 min|
+|11/11/2017|Added Player Bullets|60 Min|
