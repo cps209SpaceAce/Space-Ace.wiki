@@ -17,3 +17,5 @@
 |11/10/2017|Team Meeting|50 min|
 |11/10/2017| Talked with Robert about display tactics|35 min|
 |11/11/2017|Added Player Bullets|60 Min|
+|11/11/2017|talked with Robert about code|5 min|
+|11/11/2017|Added collision detection and basic bombs|60 Min|
