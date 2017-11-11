@@ -16,3 +16,6 @@ nov 9, 2017|added json.net, altered some save unit tests | 36 mins
 nov 10, 2017|meeting: wrote about screen, continued with load| 50 mins
 nov 11, 2017|Made Save/Load functionality and passed all unit tests| 2 hrs
 nov 11, 2017|Fixed Load functionality, created Load_Fullgame unit test|49 mins
+
+
+total time so far: 14 hr 28 mins
