@@ -19,3 +19,4 @@
 |11/11/2017|Added Player Bullets|60 Min|
 |11/11/2017|talked with Robert about code|5 min|
 |11/11/2017|Added collision detection and basic bombs|60 Min|
+|11/11/2017|Added Basic AI fire logic and unused entities handling|40 min| 
