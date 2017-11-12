@@ -21,6 +21,7 @@ Alpha - November 13, 2017
 |Entity Movement|Required|Robert Meyer|Completed|
 |High Score Screen|Required|Joanna Madanat|Completed|
 |Game Save|Required|Joanna Madanat|Completed|
+|About Screen|Required|Joanna Madanat|Completed|
 
 
 Beta - November 20, 2017
@@ -28,12 +29,11 @@ Beta - November 20, 2017
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Game Load|Required|Joanna Madanat|in progress|
-|Help Screen|Required|Joanna Madanat|Not started|
-|About Screen|Required|Joanna Madanat|in progress|
+|Help Screen|Required|Joanna Madanat|in progress|
 |Cheat Mode|Required|Joanna Madanat|Not started|
-|Level design|Optional|Robert Meyer|
-|Combat Logic|Optional|Noah Mansfield|Not started|
-|Difficulty|Required|Noah Mansfield, Robert Meyer, Joanna Madanat|Not started|
+|Level design|Optional|Robert Meyer|In progress|
+|Combat Logic|Optional|Noah Mansfield|In progress|
+|Difficulty|Required|Noah Mansfield, Robert Meyer, Joanna Madanat|In progress|
 |Sound Effects|Required|Robert Meyer|Not started|
 |Advanced AI|Optional|Joanna Madanat|Not started|
 
