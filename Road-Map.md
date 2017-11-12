@@ -19,7 +19,7 @@ Alpha - November 13, 2017
 |Basic game Logic and animation|Required|Noah Mansfield|In progress|
 |Player Movement|Required|Noah Mansfield|In progress|
 |Entity Movement|Required|Robert Meyer|In progress|
-|Game save/load|Required|Joanna Madanat|in progress|
+|Game save/load|Required|Joanna Madanat|completed|
 |High Score Screen|Required|Joanna Madanat|in progress|
 
 Beta - November 20, 2017
