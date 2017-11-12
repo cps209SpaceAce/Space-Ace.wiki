@@ -16,6 +16,7 @@ This is a journal of Robert T. Meyer
 | November 7, 2017| Team Meeting: Finished Design| 90|
 | November 7, 2017| Finished Design| 60|
 | November 9, 2017| Worked on Levels, GUI, and Movement| 180|
+| November 10, 2017| Team Meeting: | 50|
 | November 10, 2017| Levels and Entities on Map| 60|
-| November 10, 2017| Team Meeting with Noah| 35|
+| November 10, 2017| Chat with Noah| 35|
 | November 11, 2017| Ship Formations, Random Levels based on Difficulty, and GameWindow GUI| 120|
