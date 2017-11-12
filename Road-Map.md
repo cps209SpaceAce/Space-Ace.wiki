@@ -21,6 +21,8 @@ Alpha - November 13, 2017
 |Entity Movement|Required|Robert Meyer|Completed|
 |High Score Screen|Required|Joanna Madanat|Completed|
 |Game Save|Required|Joanna Madanat|Completed|
+
+
 Beta - November 20, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
