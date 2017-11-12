@@ -21,3 +21,4 @@
 |11/11/2017|Added collision detection and basic bombs|60 Min|
 |11/11/2017|Added Basic AI fire logic and unused entities handling|40 min|
 |11/11/2017| made Load write to the GUI| 15 min|
+|11/12/2017|Updated the road map| 10 min|
