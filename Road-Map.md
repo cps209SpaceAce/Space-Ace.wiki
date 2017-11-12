@@ -15,17 +15,17 @@ Alpha - November 13, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Title Screen|Required|Robert Meyer|In progress|
-|Basic game Logic and animation|Required|Noah Mansfield|In progress|
-|Player Movement|Required|Noah Mansfield|In progress|
-|Entity Movement|Required|Robert Meyer|In progress|
-|Game save/load|Required|Joanna Madanat|completed|
-|High Score Screen|Required|Joanna Madanat|in progress|
-
+|Title Screen|Required|Robert Meyer|Completed|
+|Basic game Logic and animation|Required|Noah Mansfield|Completed|
+|Player Movement|Required|Noah Mansfield|Completed|
+|Entity Movement|Required|Robert Meyer|Completed|
+|High Score Screen|Required|Joanna Madanat|Completed|
+|Game Save|Required|Joanna Madanat|Completed|
 Beta - November 20, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
+|Game Load|Required|Joanna Madanat|in progress|
 |Help Screen|Required|Joanna Madanat|Not started|
 |About Screen|Required|Joanna Madanat|in progress|
 |Cheat Mode|Required|Joanna Madanat|Not started|
