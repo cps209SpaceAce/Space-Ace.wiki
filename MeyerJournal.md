@@ -20,3 +20,4 @@ This is a journal of Robert T. Meyer
 | November 10, 2017| Levels and Entities on Map| 60|
 | November 10, 2017| Chat with Noah| 35|
 | November 11, 2017| Ship Formations, Random Levels based on Difficulty, and GameWindow GUI| 120|
+| November 12, 2017| ReadMe File and Chat with Team| 40|
