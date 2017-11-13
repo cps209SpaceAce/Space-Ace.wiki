@@ -9,6 +9,8 @@ Game
 
 * [Project Proposal](https://github.com/cps209SpaceAce/Space-Ace/wiki/Project-Proposal)
 
+[ReadMe](https://github.com/cps209SpaceAce/Space-Ace/blob/master/README.md)
+
 <!-- 
 * Instructions
 
