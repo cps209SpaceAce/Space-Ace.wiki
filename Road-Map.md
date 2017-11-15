@@ -28,10 +28,10 @@ Beta - November 20, 2017
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Game Load|Required|Joanna Madanat|in progress|
-|High Score Screen|Required|Joanna Madanat|In progress|
+|High Score|Required|Robert Meyer|In progress|
 |Help Screen|Required|Joanna Madanat|in progress|
 |Cheat Mode|Required|Joanna Madanat|Not started|
-|Level design|Optional|Robert Meyer|In progress|
+|Level design|Optional|Noah Mansfield|In progress|
 |Combat Logic|Optional|Noah Mansfield|In progress|
 |Difficulty|Required|Noah Mansfield, Robert Meyer, Joanna Madanat|In progress|
 |Sound Effects|Required|Robert Meyer|Not started|
