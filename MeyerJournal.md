@@ -22,3 +22,4 @@ This is a journal of Robert T. Meyer
 | November 11, 2017| Ship Formations, Random Levels based on Difficulty, and GameWindow GUI| 120|
 | November 12, 2017| ReadMe File and Chat with Team| 40|
 | November 13, 2017| Pushing and finished HighScore Unit Test| 25|
+| November 14, 2017| Team Meeting: Beta Planning| 40|
