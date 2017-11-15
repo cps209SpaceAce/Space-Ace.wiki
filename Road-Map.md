@@ -31,7 +31,7 @@ Beta - November 20, 2017
 |High Score|Required|Robert Meyer|In progress|
 |Help Screen|Required|Robert Meyer|in progress|
 |Cheat Mode|Required|Joanna Madanat|Not started|
-|Level design|Optional|Noah Mansfield|In progress|
+|Level design|Optional|Noah Mansfield & Robert Meyer|In progress|
 |Combat Logic|Optional|Noah Mansfield|In progress|
 |Difficulty|Required|Noah Mansfield, Robert Meyer, Joanna Madanat|In progress|
 |Sound Effects|Required|Robert Meyer|Not started|
