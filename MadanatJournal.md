@@ -18,6 +18,7 @@ nov 11, 2017|Made Save/Load functionality and passed all unit tests| 2 hrs
 nov 11, 2017|Fixed Load functionality, created Load_Fullgame unit test|49 mins
 nov 11, 2017|implemented highscore screen|49 mins
 nov 12, 2017|Made presentation video|10 mins
+nov 14, 2017|meeting for beta, implemented load formation| 40 mins
 
 
 total time so far: 15 hr 27 mins
