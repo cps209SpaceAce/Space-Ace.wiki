@@ -29,7 +29,7 @@ Beta - November 20, 2017
 | ------------- |:-------------:| -----:| -------- |
 |Game Load|Required|Joanna Madanat|in progress|
 |High Score|Required|Robert Meyer|In progress|
-|Help Screen|Required|Joanna Madanat|in progress|
+|Help Screen|Required|Robert Meyer|in progress|
 |Cheat Mode|Required|Joanna Madanat|Not started|
 |Level design|Optional|Noah Mansfield|In progress|
 |Combat Logic|Optional|Noah Mansfield|In progress|
