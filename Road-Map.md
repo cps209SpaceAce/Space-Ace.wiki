@@ -35,7 +35,7 @@ Beta - November 20, 2017
 |Combat Logic|Optional|Noah Mansfield|In progress|
 |Difficulty|Required|Noah Mansfield, Robert Meyer, Joanna Madanat|In progress|
 |Sound Effects|Required|Robert Meyer|Not started|
-|Advanced AI|Optional|Joanna Madanat|Not started|
+|Advanced AI|Optional|Joanna Madanat|In progress|
 
 Release Candidate - November 29, 2017
 ---
