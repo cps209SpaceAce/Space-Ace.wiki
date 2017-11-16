@@ -19,6 +19,7 @@ nov 11, 2017|Fixed Load functionality, created Load_Fullgame unit test|49 mins
 nov 11, 2017|implemented highscore screen|49 mins
 nov 12, 2017|Made presentation video|10 mins
 nov 14, 2017|meeting for beta, implemented load formation| 40 mins
+nov 16, 2017|implemented Tracker AI, ad mines with their corresponding loads|1 hr 15 mins
 
 
-total time so far: 15 hr 27 mins
+total time so far: 17 hr 22 mins
