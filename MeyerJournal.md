@@ -23,3 +23,5 @@ This is a journal of Robert T. Meyer
 | November 12, 2017| ReadMe File and Chat with Team| 40|
 | November 13, 2017| Pushing and finished HighScore Unit Test| 25|
 | November 14, 2017| Team Meeting: Beta Planning| 40|
+| November 16, 2017| Working on Difficulty, Levels, and Level Timers | 180|
+| November 17, 2017| Added High Score| 60|
