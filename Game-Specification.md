@@ -45,7 +45,7 @@ The top players will be recorded on the High Score Page.
 | Kill| on kill | 50 * Difficulty Bonus|
 | Lives| At end of level| Lives Left * 300 * Difficulty Bonus|
 | Bombs| At end of level| Bombs Left * 250 * Difficulty Bonus|
-
+| Win| At end of game | 1000|
 | Difficulty        | Bonus|
 | ------------- |:-------------:|
 |Easy|   Score * 1.0|
