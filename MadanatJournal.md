@@ -21,7 +21,7 @@ nov 12, 2017|Made presentation video|10 mins
 nov 14, 2017|meeting for beta, implemented load formation| 40 mins
 nov 16, 2017|implemented Tracker AI, ad mines with their loads|1 hr 15 mins
 nov 16, 2017|edited load/save|30 mins
-nov 18, 2017|implemented PowerUp class and its load/save. Added some powerup code to player|31 mins
+nov 18, 2017|implemented PowerUp class and its load/save|31 mins
+nov 18, 2017|implemented powerups in player|11 mins
 
-
-total time so far: 17 hr 53 mins
+total time so far: 18 hr 04 mins
