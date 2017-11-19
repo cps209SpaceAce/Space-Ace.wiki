@@ -23,6 +23,8 @@
 |11/11/2017| made Load write to the GUI| 15 min|
 |11/12/2017|Updated the road map| 10 min|
 |11/14/2017| Meeting about beta | 40 min|
-
+|11/16/2017|Talked with Robert about level design|5 min|
+|11/18/2017|Added death| 40 min|
+|11/18/2017|team meeting| 55 min|
 
 Current total as of 11/13/2017: 18.25 hr
