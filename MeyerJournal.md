@@ -28,3 +28,4 @@ This is a journal of Robert T. Meyer
 | November 18, 2017| Finished High Score, Sound, worked on PowerUps, fixed bugs| 330|
 | November 18, 2017| Finished Help Screen| 30|
 | November 18, 2017| Team Meeting| 60|
+| November 19, 2017| Noah and I talked| 30|
