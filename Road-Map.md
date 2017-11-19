@@ -41,7 +41,7 @@ Release Candidate - November 29, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Power-Ups|Bonus|Noah Mansfield|In progress|
+|Power-Ups|Bonus|Joanna Madanat & Noah Mansfield|In progress|
 |Ships Skin Selection|Bonus|Robert Meyer|Not started|
 |Bosses|Bonus|Noah Mansfield, Robert Meyer, Joanna Madanat|Not started|
 
