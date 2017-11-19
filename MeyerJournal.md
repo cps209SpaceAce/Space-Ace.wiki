@@ -25,4 +25,4 @@ This is a journal of Robert T. Meyer
 | November 14, 2017| Team Meeting: Beta Planning| 40|
 | November 16, 2017| Working on Difficulty, Levels, and Level Timers | 180|
 | November 17, 2017| Added High Score| 60|
-| November 18, 2017| Added High Score| 330|
+| November 18, 2017| Finished High Score, Sound, worked on PowerUps, fixed bugs| 330|
