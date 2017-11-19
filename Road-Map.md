@@ -28,20 +28,20 @@ Beta - November 20, 2017
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
 |Game Load|Required|Joanna Madanat|in progress|
-|High Score|Required|Robert Meyer|In progress|
+|High Score|Required|Robert Meyer| Completed|
 |Help Screen|Required|Robert Meyer|in progress|
 |Cheat Mode|Required|Joanna Madanat|In progress|
-|Level design|Optional|Noah Mansfield & Robert Meyer|In progress|
+|Level design|Optional|Noah Mansfield & Robert Meyer|Completed|
 |Combat Logic|Optional|Noah Mansfield|In progress|
-|Difficulty|Required|Noah Mansfield, Robert Meyer, Joanna Madanat|In progress|
-|Sound Effects|Required|Robert Meyer|Not started|
-|Advanced AI|Optional|Joanna Madanat|In progress|
+|Difficulty|Required|Noah Mansfield & Robert Meyer|Completed|
+|Sound Effects|Required|Robert Meyer|Completed|
+|Advanced AI|Optional|Joanna Madanat|Completed|
 
 Release Candidate - November 29, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Power-Ups|Bonus|Noah Mansfield|Not started|
+|Power-Ups|Bonus|Noah Mansfield|In progress|
 |Ships Skin Selection|Bonus|Robert Meyer|Not started|
 |Bosses|Bonus|Noah Mansfield, Robert Meyer, Joanna Madanat|Not started|
 
