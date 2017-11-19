@@ -32,7 +32,7 @@ Beta - November 20, 2017
 |Help Screen|Required|Robert Meyer|in progress|
 |Cheat Mode|Required|Joanna Madanat|In progress|
 |Level design|Optional|Noah Mansfield & Robert Meyer|Completed|
-|Combat Logic|Optional|Noah Mansfield|In progress|
+|Combat Logic|Optional|Noah Mansfield|Completed|
 |Difficulty|Required|Noah Mansfield & Robert Meyer|Completed|
 |Sound Effects|Required|Robert Meyer|Completed|
 |Advanced AI|Optional|Joanna Madanat|Completed|
