@@ -26,3 +26,4 @@ This is a journal of Robert T. Meyer
 | November 16, 2017| Working on Difficulty, Levels, and Level Timers | 180|
 | November 17, 2017| Added High Score| 60|
 | November 18, 2017| Finished High Score, Sound, worked on PowerUps, fixed bugs| 330|
+| November 18, 2017| Finished Help Screen| 30|
