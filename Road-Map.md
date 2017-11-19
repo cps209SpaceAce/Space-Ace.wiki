@@ -47,6 +47,3 @@ Release Candidate - November 29, 2017
 
 Final Release - December 4, 2017
 ---
-|Project Management	|Type	|Developer	|Status|
-| ------------- |:-------------:| -----:| -------- |
-
