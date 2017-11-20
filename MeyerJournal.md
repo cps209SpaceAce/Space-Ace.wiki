@@ -29,3 +29,4 @@ This is a journal of Robert T. Meyer
 | November 18, 2017| Finished Help Screen| 30|
 | November 18, 2017| Team Meeting| 60|
 | November 19, 2017| Noah and I talked| 30|
+| November 20, 2017| Team Meeting in Class about Can. R.| 50|
