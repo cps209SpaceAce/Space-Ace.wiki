@@ -25,5 +25,6 @@ nov 18, 2017|implemented PowerUp class and its load/save|31 mins
 nov 18, 2017|implemented powerups in player and editted a few things|24 mins
 nov 18, 2017|repaired load/save unit tests|1 hr 11 mins
 nov 18, 2017|meeting, discussed beta|50 mins
+nov 19, 2017|made Beta video|35 mins
 
-total time so far: 20 hr 09 mins
+total time so far: 20 hr 44 mins
