@@ -27,7 +27,7 @@ Beta - November 20, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Game Load|Required|Joanna Madanat|in progress|
+|Game Load|Required|Joanna Madanat|Completed|
 |High Score|Required|Robert Meyer| Completed|
 |Help Screen|Required|Robert Meyer|completed|
 |Cheat Mode|Required|Noah Mansfield|completed|
@@ -41,9 +41,10 @@ Release Candidate - November 29, 2017
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Power-Ups|Bonus|Joanna Madanat & Noah Mansfield|In progress|
-|Ships Skin Selection|Bonus|Robert Meyer|Not started|
+|Power-Ups|Bonus|Joanna Madanat & Noah Mansfield|In Progress|
+|Ships Skin Selection|Bonus|Robert Meyer|Not Started|
 |Bosses|Bonus|Noah Mansfield, Robert Meyer, Joanna Madanat|Not started|
+|Level Pacing|Bonus|Robert Meyer|Not Started|
 
 Final Release - December 4, 2017
 ---
