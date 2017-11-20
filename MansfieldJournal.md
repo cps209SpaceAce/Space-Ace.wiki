@@ -27,5 +27,6 @@
 |11/18/2017|Added death| 40 min|
 |11/18/2017|team meeting| 55 min|
 |11/19/2017|fixed powerup spawn on load| 15 min|
+|11/19/2017|Class Meeting|50 min|
 
 Current total as of 11/13/2017: 18.25 hr
