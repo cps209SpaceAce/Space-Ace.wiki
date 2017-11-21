@@ -27,6 +27,6 @@ nov 18, 2017|repaired load/save unit tests|1 hr 11 mins
 nov 18, 2017|meeting, discussed beta|50 mins
 nov 19, 2017|made Beta video|35 mins
 nov 20,2017|Class lab day| 50 mins
-nov 21, 2017|added more powerups; fixed load and mines; enabled save cheat mode|1 hr 38 mins
+nov 21, 2017|added powerups; fixed load + mines; enabled save cheat mode|1 hr 38 mins
 
 total time so far: 21 hr 34 mins
