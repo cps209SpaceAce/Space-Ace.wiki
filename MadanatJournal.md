@@ -29,4 +29,4 @@ nov 19, 2017|made Beta video|35 mins
 nov 20,2017|Class lab day| 50 mins
 nov 21, 2017|added more powerups, game now saves cheatmode state, fixed mines and load|1 hr 38 mins
 
-total time so far: 21 hr 34 mins
+total time so far: 23 hr 12 mins
