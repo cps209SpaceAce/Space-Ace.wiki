@@ -28,5 +28,6 @@ nov 18, 2017|meeting, discussed beta|50 mins
 nov 19, 2017|made Beta video|35 mins
 nov 20,2017|Class lab day| 50 mins
 nov 21, 2017|added more powerups, game now saves cheatmode state, fixed mines and load|1 hr 38 mins
+nov 21, 2017|adjusted unit tests, made minor adjustments and added Load_UnknownType unit test|35 mins
 
-total time so far: 23 hr 12 mins
+total time so far: 23 hr 47 mins
