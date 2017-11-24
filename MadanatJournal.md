@@ -30,5 +30,6 @@ nov 20,2017|Class lab day| 50 mins
 nov 21, 2017|added more powerups, game now saves cheatmode state, fixed mines and load|1 hr 38 mins
 nov 21, 2017|adjusted unit tests, made minor adjustments and added Load_UnknownType unit test|35 mins
 nov 23,2017|Added Entity unit tests and increased overall coverage|1 hr 22 mins
+nov 24, 2017|added more unit tests, minor edits|3 hrs 23 mins
 
-total time so far: 25 hr 9 mins
+total time so far: 28 hr 32 mins
