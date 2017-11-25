@@ -29,5 +29,5 @@
 |11/19/2017|fixed powerup spawn on load|15|
 |11/19/2017|Class Meeting|50|
 |11/21/2017| Worked On Bullet Power-Ups|60|
-|11/24/2017|worked on power-ups and bosses|150|
+|11/24/2017|worked on power-ups and bosses|160|
 Current total as of 11/13/2017: 18.25 hr
