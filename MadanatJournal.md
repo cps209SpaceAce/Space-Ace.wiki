@@ -32,5 +32,6 @@ nov 21, 2017|adjusted unit tests, made minor adjustments and added Load_UnknownT
 nov 23,2017|Added Entity unit tests and increased overall coverage|1 hr 22 mins
 nov 24, 2017|added more unit tests, minor edits|3 hrs 23 mins
 nov 24,2017|Added levels unit tests|1 hr 35 mins
+nov 26, 2017|Reviewed code changes, added initial new boss code|18 mins
 
-total time so far: 30 hr 07 mins
+total time so far: 30 hr 25 mins
