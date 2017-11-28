@@ -33,3 +33,4 @@ This is a journal of Robert T. Meyer
 | November 26, 2017| Player Ship Select| 100|
 | November 27, 2017| Sound Fix and Power-Ups Spawning|120|
 | November 27, 2017| Power-Ups |45|
+| November 27, 2017| Team Meeting: Everything and RC |80|
