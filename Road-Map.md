@@ -43,7 +43,7 @@ Release Candidate - November 29, 2017
 | ------------- |:-------------:| -----:| -------- |
 |Power-Ups|Bonus|Joanna Madanat & Noah Mansfield|In Progress|
 |Ships Skin Selection|Bonus|Robert Meyer|Not Started|
-|Bosses|Bonus|Noah Mansfield, Robert Meyer, Joanna Madanat|Not started|
+|Bosses|Bonus|Noah Mansfield, Joanna Madanat|completed|
 |Level Pacing|Bonus|Robert Meyer|Not Started|
 
 Final Release - December 4, 2017
