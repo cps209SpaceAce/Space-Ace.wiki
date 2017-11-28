@@ -31,5 +31,6 @@
 |11/21/2017| Worked On Bullet Power-Ups|60|
 |11/24/2017|worked on power-ups and bosses|160|
 |11/26/2017| worked on bosses|270|
-|11/26/2017| worked on resolving git conflicts|60| 
+|11/27/2017| worked on resolving git conflicts|60| 
+|11/27/2017| Release Candidate | 80 |
 Current total as of 11/27/2017: 30.83 hr
