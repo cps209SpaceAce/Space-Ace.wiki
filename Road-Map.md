@@ -4,11 +4,11 @@ Design Tuesday November 7
 ---
 |Project Management	|Type	|Developer	|Status|
 | ------------- |:-------------:| -----:| -------- |
-|Model Diagram|Required|Noah|Completed|
-|High Score Manager|Required|Robert|Completed|
-|Load/Save and Serialization|Required|Joanna|Completed|
-|Road Map Wiki page|Required|Noah|Completed|
-|Game Specifications|Required|Robert|Completed|
+|Model Diagram|Required|Noah Mansfield|Completed|
+|High Score Manager|Required|Robert Meyer|Completed|
+|Load/Save and Serialization|Required|Joanna Madanat|Completed|
+|Road Map Wiki page|Required|Noah Mansfield|Completed|
+|Game Specifications|Required|Robert Meyer|Completed|
 
 
 Alpha - November 13, 2017
@@ -43,7 +43,7 @@ Release Candidate - November 29, 2017
 | ------------- |:-------------:| -----:| -------- |
 |Power-Ups|Bonus|Joanna Madanat & Noah Mansfield|Completed|
 |Ships Skin Selection|Bonus|Robert Meyer|Completed|
-|Bosses|Bonus|Noah Mansfield, Joanna Madanat|Completed|
+|Bosses|Bonus|Noah Mansfield & Joanna Madanat|Completed|
 |Level Pacing|Bonus|Robert Meyer|Completed|
 
 Final Release - December 4, 2017
