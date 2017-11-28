@@ -29,8 +29,8 @@ Beta - November 20, 2017
 | ------------- |:-------------:| -----:| -------- |
 |Game Load|Required|Joanna Madanat|Completed|
 |High Score|Required|Robert Meyer| Completed|
-|Help Screen|Required|Robert Meyer|completed|
-|Cheat Mode|Required|Noah Mansfield|completed|
+|Help Screen|Required|Robert Meyer|Completed|
+|Cheat Mode|Required|Noah Mansfield|Completed|
 |Level design|Optional|Noah Mansfield & Robert Meyer|Completed|
 |Combat Logic|Optional|Noah Mansfield|Completed|
 |Difficulty|Required|Noah Mansfield & Robert Meyer|Completed|
@@ -43,7 +43,7 @@ Release Candidate - November 29, 2017
 | ------------- |:-------------:| -----:| -------- |
 |Power-Ups|Bonus|Joanna Madanat & Noah Mansfield|Completed|
 |Ships Skin Selection|Bonus|Robert Meyer|Completed|
-|Bosses|Bonus|Noah Mansfield, Joanna Madanat|completed|
+|Bosses|Bonus|Noah Mansfield, Joanna Madanat|Completed|
 |Level Pacing|Bonus|Robert Meyer|Completed|
 
 Final Release - December 4, 2017
