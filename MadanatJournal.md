@@ -34,5 +34,6 @@ nov 24, 2017|added more unit tests, minor edits|3 hrs 23 mins
 nov 24,2017|Added levels unit tests|1 hr 35 mins
 nov 26, 2017|Reviewed code changes, added initial new boss code|18 mins
 nov 26, 2017|Continued work on medium level boss|1 hr 48
+nov 27,2017|finished up medium boss, added bosses to save load|3 hrs 19 mins
 
-total time so far: 32 hr 13 mins
+total time so far: 35 hr 32 mins
