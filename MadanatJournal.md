@@ -36,5 +36,6 @@ nov 26, 2017|Reviewed code changes, added initial new boss code|18 mins
 nov 26, 2017|Continued work on medium level boss|1 hr 48
 nov 27,2017|finished up medium boss, added bosses to save load|3 hrs 19 mins
 nov 27, 2017|meeting, discussed release candidate |1 hr 20 mins
+nov 28, 2017|made release candidate video|2 mins
 
-total time so far: 36 hr 52 mins
+total time so far: 36 hr 54 mins
