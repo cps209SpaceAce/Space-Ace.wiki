@@ -37,6 +37,6 @@ nov 26, 2017|Continued work on medium level boss|1 hr 48
 nov 27,2017|finished up medium boss, added bosses to save load|3 hrs 19 mins
 nov 27, 2017|meeting, discussed release candidate |1 hr 20 mins
 nov 28, 2017|made release candidate video|2 mins
-nov 30, 2017|Bug fixes, repaired unit tests, added Boss unit tests| 3 hrs 6 mins
+nov 30, 2017|Bug fixes, repaired unit tests, added Boss unit tests| 3 hrs 13 mins
 
-total time so far: 39 hr 51 mins
+total time so far: 40 hr 04 mins
