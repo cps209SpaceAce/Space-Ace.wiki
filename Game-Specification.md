@@ -31,7 +31,7 @@ The game screen displays the player's current lives left, bombs left, current sc
 
 ### Levels and Level Progression
 
-There will be 2 levels and a boss in the game. When the player selects new game it will start him at the beginning of Level 1. If the player survives the whole level (15 Secs), he will continue to the next Level. After 2 Levels the boss will appear and the player must kill the boss to be able to win the game. When the player wins or loses all of his lives, the game will end, and the player will be prompted to enter his name for the High Score screen.
+There will be 2 levels and a boss in the game. When the player selects new game it will start him at the beginning of Level 1. If the player survives the whole level (15 Secs), he will continue to the next Level after a short transition. After 2 Levels the boss will appear and the player must kill the boss to be able to win the game. When the player wins or loses all of his lives, the game will end, and the player will be prompted to enter his name for the High Score screen.
 
 ### Scoring
 
@@ -54,30 +54,34 @@ The top players will be recorded on the High Score Page.
 
 ### Difficulty Levels
 
-There will be 3 levels of Difficulty (Easy, Medium, Hard). From easy to hard the enemies fire more often, projectiles move faster, and more enemies appear. The difficulty will increase the players score.
+There will be 3 levels of Difficulty (Easy, Medium, Hard). From easy to hard the enemies fire more often and different enemies appear. The difficulty will increase the players score.
 
 ### Cheat Mode
 
-If the user enables Cheat Mode, he will be able to take damage while playing. He will also be granted an unlimited amount of bombs. This will disable the ability to be placed on the High Score when the user wins.
+If the user enables Cheat Mode, he will be able to take damage while playing.
 
 ### AI
 
 There will be a few different types of AI.
 
-* Asteroids - Cannot be destroyed and will slowly move.
+* Asteroids - Life is based on size and will slowly move.
 
-* Mines - Can be destroyed and will blow up if the players comes close enough.
+* Mines - Can be destroyed and will track the player.
 
 * Basic Ships - Can be destroyed, will slowly move in a straight line, and shoot in a straight line.
 
 * Special Ships - Can be destroyed, will have different movement and shooting patterns like
 
-   Move in a group formation.
+   Sin - Move up/down a little and shoots.
 
-   Shoot homing missiles.
+   Cos - Move up/down a lot and shoots.
 
-   Move rapidly up and down.
+   Tracker - Tracks the player and shoots at the player.
 
-   Extra Health
+* Boss - 3 Types
 
-* Boss - Will stay on the right side of the screen and have special aiming patterns. Will have a lot of health.
+   Easy - First it shoots and move forward to try to hit the player randomly. Then tracks the player and does the same.
+   
+   Medium - First tracks and shoots at the player. Then speed up the attacks and build asteroid walls.
+    
+   Hard -  Moves in a figure eight and shoots at the player.
