@@ -42,5 +42,6 @@ dec 2, 2017 |fixed loading of Speed and invincibility, and loading medium boss s
 dec 3, 2017|fixed more bugs (hard boss and loading), had brother test for bugs (got mostly complaints), added more unit tests|3 hr 37 mins
 dec 3, 2017|finished up unit tests|15 mins
 dec 3, 2017|Wrote comments and labels |1 hr
+dec 3, 2017|Headers and comments, made release video|23 mins
 
-total time so far: 46 hr 19 mins
+total time so far: 46 hr 42 mins
