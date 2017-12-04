@@ -3,13 +3,13 @@
 
 Overview
 ---
-Space Ace is a Side-Scroller Space Shooter where you must kill and survive until the end of the level. You can fly around as enemies fly toward you from the right. You can shoot the enemies and destroy them, but they can also shoot (or run into) you. The player will lose a life every hit he takes. Make it to the end of the level without losing all of your lives to continue to the next level. The more bombs and lives the player has at the end of a level will increase his score.
+Space Ace is a Side-Scroller Space Shooter where you must kill and survive until the end of the level. You can fly around as enemies fly toward you from the right. You can shoot the enemies and destroy them, but they can also shoot (or run into) you. The player will lose a life every hit he takes. Make it through 2 levels and beat the boss to win. The more bombs and lives the player has at the end of a game will increase his score.
 
 Gameplay
 ---
 ### Menus
 Title Menu
-* You can choose a ship skin, set the difficulty level, start a new game, or load the last save.
+* You can choose a ship skin, set the difficulty level, start a new game, or load the last save. And get to other menus from here.
 
 About Menu
 * Information about the game creators.
@@ -27,12 +27,11 @@ The game screen displays the player's current lives left, bombs left, current sc
 * The player can control his ship with the arrow keys. 
 * Space will make the player's ship shoot toward the right. 
 * 'X' will use one of the player's bombs. 
-* 'Z' will use the player's stored power-up.
 * 'ESC' will open the pause menu.
 
 ### Levels and Level Progression
 
-There will be 2 levels and a boss in the game. When the player selects new game it will start him at the beginning of Level 1. If the player survives the whole level (1-2 mins), he will continue to the next Level. After 2 Levels the boss will appear and the player must kill the boss to be able to win the game. When the player wins or loses all of his lives, the game will end, and the player will be prompted to enter his name for the High Score screen.
+There will be 2 levels and a boss in the game. When the player selects new game it will start him at the beginning of Level 1. If the player survives the whole level (15 Secs), he will continue to the next Level. After 2 Levels the boss will appear and the player must kill the boss to be able to win the game. When the player wins or loses all of his lives, the game will end, and the player will be prompted to enter his name for the High Score screen.
 
 ### Scoring
 
