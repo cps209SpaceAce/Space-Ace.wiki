@@ -78,7 +78,7 @@ There will be a few different types of AI.
 
    Tracker - Tracks the player and shoots at the player.
 
-* Boss - 3 Types
+* Boss - 3 Types based on current difficulty.
 
    Easy - First it shoots and move forward to try to hit the player randomly. Then tracks the player and does the same.
    
