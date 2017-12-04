@@ -40,6 +40,6 @@ At the end of retreaving the data from the file, the Save() function returns a G
 updated information to replace the current one.
 
 # ISerilizable:
-The entity class implements the ISerializable interface, meaning that every object inheriting from entity must have a Serialize() method that returns a string that consists of all of the objects save-able componenets.
+The Entity class implements the ISerializable interface, meaning that every object inheriting from entity must have a Serialize() method that returns a string that consists of all of the objects save-able componenets.
 
 Within the Entity class there is a static factory method called Deserialize() that takes in a string sequence(from the file reader) and deciphers it to create the object specified by the string sequence.
