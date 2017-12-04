@@ -3,7 +3,7 @@
 
 Overview
 ---
-Space Ace is a Side-Scroller Space Shooter where you must kill and survive until the end of the level. You can fly around as enemies fly toward you from the right. You can shoot the enemies and destroy them, but they can also shoot (or run into) you. The player will lose a life every hit he takes. Make it through 2 levels and beat the boss to win. The more bombs and lives the player has at the end of a game will increase his score.
+Space Ace is a Side-Scroller Space Shooter where you must kill and survive until the end of the level. You can fly around as enemies fly toward you from the right. You can shoot the enemies and destroy them, but they can also shoot (or run into) you. The player will lose a life every hit he takes. Hit or shoot Power Ups to get a boost. Make it through 2 levels and beat the boss to win. The more bombs and lives the player has at the end of a game will increase his score.
 
 Gameplay
 ---
@@ -85,3 +85,16 @@ There will be a few different types of AI.
    Medium - First tracks and shoots at the player. Then speed up the attacks and build asteroid walls.
     
    Hard -  Moves in a figure eight and shoots at the player.
+
+### Power Ups
+
+* Extra Life - Adds a life.
+* Extra Bomb - Adds a bomb.
+* Invincibility - Can not take damage.
+* Speed - Ship moves faster.
+
+Only can have one of the bullet power up at a time.
+
+* Rapid Shot - Faster shooting
+* Tri-Shot - 3 Spread Shoot
+* Hex-Shot - 2 Curving bullets
