@@ -67,14 +67,10 @@ There will be a few different types of AI.
 |Type| Notes|
 | ------------- |:-------------:|
 |Asteroids|Life is based on size and will slowly move.|
-|Mines|Can be destroyed and will track the player.|
 |Basic Ships|Can be destroyed, will slowly move in a straight line, and shoot in a straight line.|
-
-|Special Ships - Type| Notes|
-| ------------- |:-------------:|
-|Special Ships|Can be destroyed, will have different movement and shooting patterns like|
-|Sin|Move up/down a little and shoots.|
-|Cos|Move up/down a lot and shoots.|
+|Formation - Sin|Move up/down a little and shoots.|
+|Formation - Cos|Move up/down a lot and shoots.|
+|Mines|Can be destroyed and will track the player.|
 |Tracker|Tracks the player and shoots at the player.|
 
 |Boss Type| Notes|
