@@ -33,4 +33,5 @@
 |11/26/2017| worked on bosses|270|
 |11/27/2017| worked on resolving git conflicts|60| 
 |11/27/2017| Release Candidate | 80 |
+|12/4/2017| debugging and comment| 90 min|
 Current total as of 11/27/2017: 30.83 hr
