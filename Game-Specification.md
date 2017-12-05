@@ -64,27 +64,25 @@ If the user enables Cheat Mode, he will be able to take damage while playing.
 
 There will be a few different types of AI.
 
-* Asteroids - Life is based on size and will slowly move.
+|Type| Notes|
+| ------------- |:-------------:|
+|Asteroids|Life is based on size and will slowly move.|
+|Mines|Can be destroyed and will track the player.|
+|Basic Ships|Can be destroyed, will slowly move in a straight line, and shoot in a straight line.|
 
-* Mines - Can be destroyed and will track the player.
+|Special Ships - Type| Notes|
+| ------------- |:-------------:|
+|Special Ships|Can be destroyed, will have different movement and shooting patterns like|
+|Sin|Move up/down a little and shoots.|
+|Cos|Move up/down a lot and shoots.|
+|Tracker|Tracks the player and shoots at the player.|
 
-* Basic Ships - Can be destroyed, will slowly move in a straight line, and shoot in a straight line.
-
-* Special Ships - Can be destroyed, will have different movement and shooting patterns like
-
-   Sin - Move up/down a little and shoots.
-
-   Cos - Move up/down a lot and shoots.
-
-   Tracker - Tracks the player and shoots at the player.
-
-* Boss - 3 Types based on current difficulty.
-
-   Easy - First it shoots and move forward to try to hit the player randomly. Then tracks the player and does the same.
-   
-   Medium - First tracks and shoots at the player. Then speed up the attacks and build asteroid walls.
-    
-   Hard -  Moves in a figure eight and shoots at the player.
+|Boss Type| Notes|
+| ------------- |:-------------:|
+|Boss|3 Types based on current difficulty.|
+|Easy|First it shoots and move forward to try to hit the player randomly. Then tracks the player and does the same.|
+|Medium|First tracks and shoots at the player. Then speed up the attacks and build asteroid walls.   |
+|Hard|Moves in a figure eight and shoots at the player.|
 
 ### Power Ups
 
