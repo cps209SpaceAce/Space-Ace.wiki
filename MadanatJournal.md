@@ -46,4 +46,4 @@ dec 3, 2017|Headers and comments, made release video|23 mins
 dec 4, 2017|short meeting discussing finalizing project| 10 mins
 dec 4, 2017|Updated serialization design, personal report| 35 mins
 
-## total time so far: 47 hr 27 mins
+## total time: 47 hr 27 mins
