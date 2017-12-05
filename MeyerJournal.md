@@ -35,3 +35,7 @@ This is a journal of Robert T. Meyer
 | November 27, 2017| Power-Ups |45|
 | November 27, 2017| Team Meeting: Everything and RC |80|
 | November 29, 2017| Finished Help and Game GUI |60|
+| December 2, 2017|Images, Debugging, and Comments|90|
+| December 3, 2017|Debugging,Report and Comments|60|
+| December 4, 2017|Comments and ReadMe |90|
+| December 4, 2017|Team Meeting|10|
