@@ -43,6 +43,7 @@ dec 3, 2017|fixed more bugs (hard boss and loading), had brother test for bugs (
 dec 3, 2017|finished up unit tests|15 mins
 dec 3, 2017|Wrote comments and labels |1 hr
 dec 3, 2017|Headers and comments, made release video|23 mins
+dec 4, 2017|short meeting discussing finalizing project| 10 mins
 dec 4, 2017|Updated serialization design, personal report| 35 mins
 
-total time so far: 47 hr 17 mins
+## total time so far: 47 hr 27 mins
