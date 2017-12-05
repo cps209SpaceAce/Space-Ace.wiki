@@ -73,22 +73,21 @@ There will be a few different types of AI.
 |Mines|Can be destroyed and will track the player.|
 |Tracker|Tracks the player and shoots at the player.|
 
-|Boss Type| Notes|
+|Bosses| Notes|
 | ------------- |:-------------:|
-|Boss|3 Types based on current difficulty.|
 |Easy|First it shoots and move forward to try to hit the player randomly. Then tracks the player and does the same.|
 |Medium|First tracks and shoots at the player. Then speed up the attacks and build asteroid walls.   |
 |Hard|Moves in a figure eight and shoots at the player.|
 
 ### Power Ups
 
-* Extra Life - Adds a life.
-* Extra Bomb - Adds a bomb.
-* Invincibility - Can not take damage.
-* Speed - Ship moves faster.
-
-Only can have one of the bullet power up at a time.
-
-* Rapid Shot - Faster shooting
-* Tri-Shot - 3 Spread Shoot
-* Hex-Shot - 2 Curving bullets
+|Power Ups| Notes|
+| ------------- |:-------------:|
+|Extra Life|Adds a life.|
+|Extra Bomb|Adds a bomb.|
+|Invincibility|Can not take damage.|
+|Speed|Ship moves faster.|
+||Only can have one of the bullet power up at a time.|
+|Rapid Shot|Faster shooting|
+|Tri-Shot|3 Spread Shoot|
+|Hex-Shot|2 Curving bullets|
